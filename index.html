@@ -1,0 +1,2855 @@
+<!DOCTYPE html>
+<html lang="mr" data-lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B4332">
+<title>Tushar Trading Company — Agricultural &amp; Construction Material Dealer, Mohol, Solapur</title>
+<link rel="icon" href="logo-icon.png" type="image/png">
+<link rel="apple-touch-icon" href="logo-icon.png">
+
+<meta name="description" content="Authorised dealer of KSB, Finolex Plasson, Swastik, Ultratech, Vicat, Polad &amp; TATA. Pipes, drip irrigation, pumps, cement &amp; steel in stock at Kamati, Mohol — on the Solapur–Pandharpur road. Ask a rate on WhatsApp.">
+<meta name="keywords" content="drip irrigation dealer Mohol, pipe dealer Solapur, KSB pump dealer Solapur, cement dealer Mohol, Ultratech dealer, Finolex dealer, steel dealer Solapur, building material Kamati">
+<meta name="robots" content="index, follow">
+<!-- LAUNCH: set the real domain, then uncomment.
+<link rel="canonical" href="https://example.com/"> -->
+
+<meta property="og:title" content="Tushar Trading Company — Mohol, Solapur">
+<meta property="og:description" content="12+ authorised brands for agriculture &amp; construction. Pumps, pipes, drip, cement, steel — in stock today.">
+<meta property="og:image" content="og-image.png">
+<!-- LAUNCH: og:image and og:url must become absolute URLs before sharing. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="mr_IN">
+<meta property="og:locale:alternate" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Structured data. telephone, geo and openingHours are deliberately absent
+     rather than filled with placeholders — bad NAP data is worse than none,
+     and this must match the Google Business Profile exactly once confirmed. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HardwareStore",
+  "name": "Tushar Trading Company",
+  "alternateName": "तुषार ट्रेडिंग कंपनी",
+  "description": "Multi-brand dealership for agricultural and construction materials",
+  "email": "tushartradingco10@gmail.com",
+  "image": "og-image.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kamati Budruk (Kamti)",
+    "addressLocality": "Mohol",
+    "addressRegion": "Maharashtra",
+    "postalCode": "413213",
+    "addressCountry": "IN"
+  },
+  "areaServed": ["Mohol", "Solapur", "Mangalwedha", "Sangola", "Pandharpur"],
+  "brand": [
+    {"@type": "Brand", "name": "KSB"},
+    {"@type": "Brand", "name": "KBR Pumps"},
+    {"@type": "Brand", "name": "Swastik Pipes"},
+    {"@type": "Brand", "name": "Finolex Plasson"},
+    {"@type": "Brand", "name": "RDK Plast"},
+    {"@type": "Brand", "name": "Superjet"},
+    {"@type": "Brand", "name": "Ultratech"},
+    {"@type": "Brand", "name": "Vicat"},
+    {"@type": "Brand", "name": "Polad Steel"},
+    {"@type": "Brand", "name": "TATA Shakti"},
+    {"@type": "Brand", "name": "TATA Wireon"},
+    {"@type": "Brand", "name": "Lisha"}
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Agricultural & Construction Materials",
+    "itemListElement": [
+      {"@type": "OfferCatalog", "name": "Agriculture",
+       "itemListElement": ["Water Pumps", "Pipes", "Micro Irrigation", "Filters & Valves", "Fittings & Spares", "Sprayers", "Water Tanks", "Tools & Hardware"]},
+      {"@type": "OfferCatalog", "name": "Construction",
+       "itemListElement": ["Cement", "Steel & Wire", "Electricals", "Construction Chemicals", "Plumbing & Sanitary", "Hardware"]}
+    ]
+  }
+}
+</script>
+
+<!-- Fonts: Noto Sans Devanagari only. Google serves per-script unicode-range subsets
+     automatically, so the Devanagari and Latin files download separately and lazily. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap">
+
+<style>
+/* ============================================================
+   1. DESIGN TOKENS
+   ============================================================ */
+:root{
+  /* colour */
+  --color-primary:#1B4332;
+  --color-primary-light:#2D6A4F;
+  --color-accent:#C0761A;
+  --color-accent-hover:#A86515;
+  --color-surface:#FBF9F4;
+  --color-surface-alt:#F0EDE5;
+  --color-ink:#16281E;
+  --color-ink-muted:#4A635A;
+  --color-success:#2D6A4F;
+  --color-whatsapp:#25D366;
+  --color-border:#D4CFC7;
+  --color-white:#FFFFFF;
+  --color-danger:#B3261E;
+
+  /* type */
+  --font-display:'Noto Sans Devanagari','Source Serif 4',serif;
+  --font-body:'Noto Sans Devanagari','Noto Sans',system-ui,sans-serif;
+
+  --fs-display:28px;
+  --fs-h2:22px;
+  --fs-h3:18px;
+  --fs-body:16px;
+  --fs-caption:14px;
+  --fs-price:24px;
+
+  /* 8px spacing scale */
+  --sp-1:4px;  --sp-2:8px;  --sp-3:12px; --sp-4:16px;
+  --sp-5:24px; --sp-6:32px; --sp-7:48px; --sp-8:64px; --sp-9:96px;
+
+  /* radius */
+  --radius-btn:8px;
+  --radius-card:12px;
+  --radius-input:8px;
+  --radius-pill:24px;
+  --radius-modal:16px;
+
+  /* elevation */
+  --shadow-subtle:0 1px 3px rgba(0,0,0,0.08);
+  --shadow-medium:0 4px 12px rgba(0,0,0,0.12);
+  --shadow-elevated:0 8px 24px rgba(0,0,0,0.16);
+
+  /* layout */
+  --wrap:1200px;
+  --tap:44px;              /* minimum touch target — PRD 12 */
+  --logo-h:48px;
+}
+
+/* Desktop type scale (PRD 9) */
+@media (min-width:768px){
+  :root{
+    --fs-display:48px;
+    --fs-h2:32px;
+    --fs-h3:24px;
+    --fs-body:18px;
+    --fs-price:28px;
+    --logo-h:56px;
+  }
+}
+
+/* ============================================================
+   2. RESET
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  font-size:var(--fs-body);
+  line-height:1.5;
+  color:var(--color-ink);
+  background:var(--color-surface);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4,p,figure,ul{margin:0}
+ul{padding:0;list-style:none}
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.2;font-weight:700}
+h1{font-size:var(--fs-display)}
+h2{font-size:var(--fs-h2)}
+h3{font-size:var(--fs-h3)}
+img,svg{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+a{color:inherit;text-decoration:none}
+body.is-locked{overflow:hidden}
+
+/* ============================================================
+   3. BILINGUAL SYSTEM — Marathi is the default
+   Every user-facing string ships in both languages; one CSS rule
+   switches the whole page, logo included, with no DOM work.
+   ============================================================ */
+[data-lang="mr"] .en{display:none !important}
+[data-lang="en"] .mr{display:none !important}
+
+/* ============================================================
+   4. UTILITIES
+   ============================================================ */
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--sp-4)}
+@media (min-width:768px){.wrap{padding-inline:var(--sp-5)}}
+
+.section{padding-block:var(--sp-7)}
+.section--alt{background:var(--color-surface-alt)}
+.section__head{margin-bottom:var(--sp-5)}
+.section__title{font-size:var(--fs-h2);color:var(--color-primary);font-family:var(--font-display);font-weight:700;line-height:1.2}
+.section__sub{color:var(--color-ink-muted);font-size:var(--fs-caption);margin-top:var(--sp-2)}
+.muted{color:var(--color-ink-muted)}
+
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+}
+
+/* Buttons — every variant clears the 44px tap minimum */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-2);
+  min-height:var(--tap);padding:var(--sp-3) var(--sp-5);
+  border-radius:var(--radius-btn);font-weight:600;font-size:var(--fs-body);
+  text-align:center;
+  transition:background-color .15s ease,transform .1s ease,box-shadow .15s ease;
+}
+.btn--primary{background:var(--color-accent);color:var(--color-white)}
+.btn--primary:hover{background:var(--color-accent-hover)}
+.btn--whatsapp{background:var(--color-whatsapp);color:var(--color-white)}
+.btn--outline{border:2px solid var(--color-primary);color:var(--color-primary);background:var(--color-white)}
+.btn--block{display:flex;width:100%}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px;border-radius:2px}
+
+/* Authorised-dealer badge — replaces star ratings everywhere (PRD 6.7.1) */
+.badge{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:3px var(--sp-2);border-radius:var(--radius-pill);
+  background:rgba(45,106,79,.12);color:var(--color-success);
+  font-size:12px;font-weight:600;line-height:1.4;
+}
+.badge svg{width:13px;height:13px;flex:none}
+
+/* ============================================================
+   5. ONBOARDING MODAL (PRD 6.1)
+   ============================================================ */
+.onboard{
+  position:fixed;inset:0;z-index:100;
+  display:flex;align-items:flex-end;justify-content:center;
+  background:rgba(22,40,30,.55);
+  opacity:1;transition:opacity .2s ease;
+}
+.onboard[hidden]{display:none}
+.onboard.is-closing{opacity:0}
+@media (min-width:600px){.onboard{align-items:center;padding:var(--sp-5)}}
+
+.onboard__card{
+  position:relative;width:100%;max-width:440px;
+  background:var(--color-surface);
+  border-radius:var(--radius-modal) var(--radius-modal) 0 0;
+  padding:var(--sp-6) var(--sp-4) var(--sp-5);
+  box-shadow:var(--shadow-elevated);
+  max-height:100dvh;overflow-y:auto;
+  animation:sheetUp .25s ease-out;
+}
+@media (min-width:600px){
+  .onboard__card{border-radius:var(--radius-card);padding:var(--sp-6)}
+}
+@keyframes sheetUp{from{transform:translateY(24px);opacity:.4}to{transform:none;opacity:1}}
+
+.onboard__close{
+  position:absolute;top:var(--sp-2);right:var(--sp-2);
+  width:var(--tap);height:var(--tap);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:var(--color-ink-muted);
+}
+.onboard__logo{height:52px;width:auto;margin:0 auto var(--sp-4)}
+.onboard__title{text-align:center;font-size:var(--fs-h3);color:var(--color-primary)}
+.onboard__lead{text-align:center;font-size:var(--fs-caption);color:var(--color-ink-muted);margin-top:var(--sp-2)}
+
+.field{margin-top:var(--sp-5)}
+.field__label{display:block;font-size:var(--fs-caption);font-weight:600;margin-bottom:var(--sp-2)}
+.field__wrap{position:relative}
+.input{
+  width:100%;min-height:48px;padding:var(--sp-3) var(--sp-4);
+  font-size:16px;                              /* 16px stops iOS zoom-on-focus */
+  background:var(--color-white);
+  border:1px solid var(--color-border);border-radius:var(--radius-input);
+}
+.input:focus{border-color:var(--color-accent);outline:none;box-shadow:0 0 0 2px rgba(192,118,26,.25)}
+.input--phone{padding-left:52px}
+.field__prefix{
+  position:absolute;left:var(--sp-4);top:50%;transform:translateY(-50%);
+  color:var(--color-ink-muted);font-size:16px;pointer-events:none;
+}
+.field__ok{
+  position:absolute;right:var(--sp-4);top:50%;transform:translateY(-50%);
+  color:var(--color-success);opacity:0;transition:opacity .15s ease;
+}
+.input:valid ~ .field__ok{opacity:1}
+.field__error{display:none;margin-top:6px;font-size:13px;color:var(--color-danger)}
+.field.has-error .field__error{display:block}
+.field.has-error .input{border-color:var(--color-danger)}
+
+/* Big language picker inside the modal */
+.langpick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3)}
+.langpick__btn{
+  min-height:52px;border:2px solid var(--color-border);border-radius:var(--radius-btn);
+  background:var(--color-white);font-weight:600;
+  transition:border-color .15s ease,background-color .15s ease,color .15s ease;
+}
+[data-lang="mr"] .langpick__btn[data-set-lang="mr"],
+[data-lang="en"] .langpick__btn[data-set-lang="en"]{
+  border-color:var(--color-accent);background:var(--color-accent);color:var(--color-white);
+}
+
+/* Consent checkbox — 24px box, 44px row */
+.consent{display:flex;gap:var(--sp-3);align-items:flex-start;margin-top:var(--sp-5);cursor:pointer;min-height:var(--tap)}
+.consent input{width:24px;height:24px;flex:none;margin-top:2px;accent-color:var(--color-primary)}
+.consent span{font-size:13px;line-height:1.45;color:var(--color-ink-muted)}
+
+.onboard__skip{
+  display:block;width:100%;min-height:var(--tap);margin-top:var(--sp-3);
+  font-size:var(--fs-caption);color:var(--color-ink-muted);text-decoration:underline;
+}
+
+/* ============================================================
+   6. HEADER (PRD 6.2)
+   ============================================================ */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:var(--color-primary);color:var(--color-surface);
+  box-shadow:var(--shadow-medium);
+}
+.header__inner{
+  display:flex;align-items:center;justify-content:space-between;gap:var(--sp-3);
+  padding-block:var(--sp-2);
+}
+.header__home{display:flex;align-items:center;gap:var(--sp-3);min-height:var(--tap);min-width:0}
+
+/* The brand logo is dark blue; a light chip keeps it legible on deep green
+   and reads as signage rather than a floating cut-out. */
+.logo{
+  background:var(--color-white);border-radius:var(--radius-btn);
+  padding:6px 10px;line-height:0;flex:none;
+  transition:padding .18s ease;
+}
+.logo img{height:var(--logo-h);width:auto;transition:height .18s ease}
+
+.header__loc{font-size:13px;opacity:.85;line-height:1.3;min-width:0}
+@media (max-width:400px){.header__loc{display:none}}
+
+/* Compact mode once the page scrolls (PRD 6.2) */
+.header.is-compact .logo{padding:4px 8px}
+.header.is-compact .logo img{height:32px}
+.header.is-compact .header__loc{display:none}
+
+/* Language toggle pill */
+.langtoggle{
+  display:flex;flex:none;padding:3px;
+  background:rgba(255,255,255,.12);border-radius:var(--radius-pill);
+}
+.langtoggle__btn{
+  min-width:var(--tap);min-height:var(--tap);padding:0 var(--sp-3);
+  border-radius:var(--radius-pill);font-size:var(--fs-caption);font-weight:600;
+  color:var(--color-surface);transition:background-color .15s ease,color .15s ease;
+}
+[data-lang="mr"] .langtoggle__btn[data-set-lang="mr"],
+[data-lang="en"] .langtoggle__btn[data-set-lang="en"]{
+  background:var(--color-accent);color:var(--color-white);
+}
+
+/* ============================================================
+   7. HERO (PRD 6.3)
+   ============================================================ */
+.hero{background:var(--color-surface);padding-block:var(--sp-5) var(--sp-7)}
+.hero__film{
+  position:relative;aspect-ratio:16/9;width:100%;
+  border-radius:var(--radius-card);overflow:hidden;
+  background:linear-gradient(135deg,var(--color-primary) 0%,var(--color-primary-light) 100%);
+  display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.8);
+}
+/* The film fills the same 16:9 box the placeholder used, so nothing in the
+   hero shifts. The gradient behind it is the last-resort backdrop if neither
+   the video nor its poster loads. */
+.hero__video{width:100%;height:100%;object-fit:cover;display:block;background:transparent}
+
+.hero__copy{margin-top:var(--sp-5);max-width:44ch}
+.hero h1{color:var(--color-primary)}
+.hero__sub{margin-top:var(--sp-3);color:var(--color-ink-muted)}
+.hero__cta{margin-top:var(--sp-5);display:flex;flex-direction:column;gap:var(--sp-3);align-items:flex-start}
+.hero__dir{
+  display:inline-flex;align-items:center;gap:6px;min-height:var(--tap);
+  color:var(--color-primary);font-weight:600;text-decoration:underline;text-underline-offset:3px;
+}
+@media (min-width:768px){
+  .hero{padding-block:var(--sp-6) var(--sp-8)}
+  .hero__inner{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--sp-7);align-items:center}
+  .hero__copy{margin-top:0}
+  .hero__cta{flex-direction:row;align-items:center}
+}
+
+/* ============================================================
+   8. DEALERSHIP WALL (PRD 6.4)
+   ============================================================ */
+.brands__group{margin-top:var(--sp-5)}
+.brands__grouplabel{
+  display:flex;align-items:center;gap:var(--sp-3);
+  font-size:var(--fs-caption);font-weight:600;color:var(--color-primary);
+  margin-bottom:var(--sp-3);
+}
+.brands__grouplabel::after{content:"";flex:1;height:1px;background:var(--color-border)}
+
+.brands__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-3)}
+@media (min-width:600px){.brands__grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:900px){.brands__grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+.brand{
+  display:flex;flex-direction:column;align-items:center;gap:var(--sp-2);
+  background:var(--color-white);border:1px solid #E0E0E0;border-radius:var(--radius-btn);
+  padding:var(--sp-3) var(--sp-2);min-height:var(--tap);text-align:center;
+  transition:box-shadow .15s ease,transform .15s ease;
+}
+.brand:hover{box-shadow:var(--shadow-medium);transform:translateY(-1px)}
+/* Placeholder tile until the real dealership logo artwork is supplied */
+.brand__mark{
+  width:100%;aspect-ratio:3/2;border-radius:6px;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:13px;letter-spacing:.02em;color:var(--color-white);
+  padding:2px;line-height:1.15;
+}
+.brand__name{font-size:12px;font-weight:600;color:var(--color-ink)}
+
+/* ============================================================
+   9. TWO DOORWAYS (PRD 6.5)
+   ============================================================ */
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3)}
+@media (min-width:768px){.doors{gap:var(--sp-5)}}
+
+.door{
+  display:flex;flex-direction:column;gap:var(--sp-3);
+  aspect-ratio:3/4;padding:var(--sp-4);
+  border-radius:var(--radius-card);color:var(--color-white);
+  background:linear-gradient(160deg,var(--color-primary) 0%,#123024 100%);
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+.door--construction{background:linear-gradient(160deg,var(--color-primary-light) 0%,#1F4E3A 100%)}
+.door:hover{transform:translateY(-2px);box-shadow:var(--shadow-medium)}
+.door__icon{width:40px;height:40px;color:var(--color-accent);flex:none}
+.door__title{font-size:20px;font-family:var(--font-display);font-weight:700;line-height:1.2}
+.door__title small{display:block;font-size:13px;font-weight:400;opacity:.8;margin-top:2px}
+.door__list{font-size:12px;line-height:1.5;opacity:.85}
+.door__go{margin-top:auto;font-weight:600;font-size:var(--fs-caption);color:var(--color-accent)}
+@media (min-width:768px){
+  .door{aspect-ratio:16/9;padding:var(--sp-5)}
+  .door__title{font-size:26px}
+  .door__list{font-size:var(--fs-caption)}
+}
+
+.delivery{
+  display:flex;align-items:center;gap:var(--sp-2);
+  margin-top:var(--sp-3);padding:var(--sp-3) var(--sp-4);
+  background:rgba(192,118,26,.14);border-left:3px solid var(--color-accent);
+  border-radius:var(--radius-btn);font-size:13px;font-weight:600;color:#7A4A0E;
+}
+.delivery svg{width:18px;height:18px;flex:none;color:var(--color-accent)}
+
+/* ============================================================
+   10. CATALOG — category grid + product grid (PRD 6.6, 6.7.1)
+   ============================================================ */
+.catalog[hidden]{display:none}
+
+.catalog__bar{
+  display:flex;align-items:center;gap:var(--sp-3);
+  margin-bottom:var(--sp-4);
+}
+.catalog__back{
+  display:inline-flex;align-items:center;gap:6px;
+  min-height:var(--tap);padding-right:var(--sp-3);
+  font-size:var(--fs-caption);font-weight:600;color:var(--color-primary);flex:none;
+}
+.catalog__title{
+  font-family:var(--font-display);font-weight:700;font-size:var(--fs-h2);
+  color:var(--color-primary);line-height:1.2;
+  border-bottom:3px solid var(--color-accent);padding-bottom:2px;
+}
+.catalog__title small{display:block;font-size:var(--fs-caption);font-weight:400;color:var(--color-ink-muted);border:0}
+
+.search{position:relative;margin-bottom:var(--sp-5)}
+.search svg{
+  position:absolute;left:var(--sp-4);top:50%;transform:translateY(-50%);
+  width:20px;height:20px;color:var(--color-ink-muted);pointer-events:none;
+}
+.search .input{padding-left:46px}
+
+/* Category cards */
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-3);margin-bottom:var(--sp-6)}
+@media (min-width:600px){.cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:960px){.cats{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+.cat{
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  padding:var(--sp-3) var(--sp-2);min-height:96px;text-align:center;
+  background:var(--color-white);border:1px solid var(--color-border);
+  border-radius:var(--radius-btn);box-shadow:var(--shadow-subtle);
+  transition:border-color .15s ease,box-shadow .15s ease,transform .15s ease;
+}
+.cat:hover{box-shadow:var(--shadow-medium);transform:translateY(-1px)}
+.cat.is-active{border-color:var(--color-accent);box-shadow:0 0 0 2px rgba(192,118,26,.25)}
+.cat svg{width:32px;height:32px;color:var(--color-primary-light);flex:none}
+.cat.is-active svg{color:var(--color-accent)}
+.cat__name{font-size:13px;font-weight:700;line-height:1.25}
+.cat__en{font-size:11px;color:var(--color-ink-muted);line-height:1.2}
+.cat__n{font-size:11px;color:var(--color-ink-muted)}
+
+/* Product cards */
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3)}
+@media (min-width:600px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:960px){.pgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-4)}}
+
+.pcard{
+  position:relative;
+  display:flex;flex-direction:column;text-align:left;
+  background:var(--color-white);border:1px solid var(--color-border);
+  border-radius:var(--radius-card);overflow:hidden;
+  box-shadow:var(--shadow-subtle);
+  transition:box-shadow .15s ease,transform .15s ease;
+}
+.pcard:hover{box-shadow:var(--shadow-medium);transform:translateY(-2px)}
+.pcard__img{
+  aspect-ratio:1;display:flex;align-items:center;justify-content:center;
+  background:var(--color-surface-alt);
+}
+.pcard__img svg{width:44%;height:44%;color:var(--color-primary-light);opacity:.55}
+/* Stretched link: the image button's hit area covers the whole card, so the
+   product name and price are tappable without being tiny targets of their own.
+   The CTA is lifted above it so it still receives its own taps. */
+.pcard__img::after{content:"";position:absolute;inset:0;z-index:1}
+.pcard__body{padding:var(--sp-3);display:flex;flex-direction:column;gap:4px;flex:1}
+.pcard__brand{font-size:11px;color:var(--color-ink-muted);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.pcard__name{font-size:var(--fs-caption);font-weight:700;line-height:1.3}
+.pcard__en{font-size:12px;color:var(--color-ink-muted);line-height:1.3}
+.pcard__price{font-size:var(--fs-caption);font-weight:700;color:var(--color-accent);margin-top:2px}
+.pcard__price span{font-weight:400;font-size:11px;color:var(--color-ink-muted)}
+.pcard__cta{
+  position:relative;z-index:2;
+  margin:var(--sp-3) var(--sp-3) var(--sp-3);
+  min-height:var(--tap);border-radius:var(--radius-btn);
+  background:var(--color-accent);color:var(--color-white);
+  font-size:13px;font-weight:600;
+  display:flex;align-items:center;justify-content:center;gap:6px;padding:0 var(--sp-2);
+}
+.pcard__cta svg{width:16px;height:16px;flex:none}
+
+.pnote{
+  margin-top:var(--sp-4);font-size:12px;color:var(--color-ink-muted);
+  display:flex;gap:6px;align-items:flex-start;
+}
+.pnote svg{width:15px;height:15px;flex:none;margin-top:2px}
+
+.empty{
+  padding:var(--sp-6) var(--sp-4);text-align:center;
+  color:var(--color-ink-muted);font-size:var(--fs-caption);
+}
+
+/* ============================================================
+   11. PRODUCT DETAIL SHEET (PRD 6.7.2)
+   ============================================================ */
+.sheet{
+  position:fixed;inset:0;z-index:90;
+  display:flex;align-items:flex-end;justify-content:center;
+  background:rgba(22,40,30,.55);
+}
+.sheet[hidden]{display:none}
+@media (min-width:768px){.sheet{align-items:center;padding:var(--sp-5)}}
+
+.sheet__panel{
+  position:relative;width:100%;max-width:560px;
+  max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;
+  background:var(--color-surface);
+  border-radius:var(--radius-modal) var(--radius-modal) 0 0;
+  box-shadow:var(--shadow-elevated);
+  animation:sheetUp .25s ease-out;
+  padding-bottom:var(--sp-5);
+}
+@media (min-width:768px){.sheet__panel{border-radius:var(--radius-card);max-height:88dvh}}
+.sheet.is-dragging .sheet__panel{transition:none;animation:none}
+
+.sheet__grab{
+  position:sticky;top:0;z-index:2;
+  padding:10px 0 6px;background:var(--color-surface);
+  border-radius:var(--radius-modal) var(--radius-modal) 0 0;
+  touch-action:none;cursor:grab;
+}
+.sheet__grab::before{
+  content:"";display:block;width:44px;height:4px;margin:0 auto;
+  border-radius:2px;background:var(--color-border);
+}
+@media (min-width:768px){.sheet__grab{display:none}}
+
+.langtoggle--sheet{
+  position:absolute;top:var(--sp-2);left:var(--sp-2);z-index:3;
+  background:rgba(255,255,255,.92);box-shadow:var(--shadow-subtle);
+}
+.langtoggle--sheet .langtoggle__btn{color:var(--color-ink)}
+
+.sheet__close{
+  position:absolute;top:var(--sp-2);right:var(--sp-2);z-index:3;
+  width:var(--tap);height:var(--tap);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.9);color:var(--color-ink);box-shadow:var(--shadow-subtle);
+}
+
+.sheet__img{
+  /* Capped well below the square so the placeholder icon doesn't eat the first
+     screen; real product photos still get plenty of room. */
+  aspect-ratio:1;max-height:32dvh;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--color-white);border-bottom:1px solid var(--color-border);
+}
+.sheet__img svg{width:40%;height:40%;color:var(--color-primary-light);opacity:.5}
+
+.sheet__body{padding:var(--sp-4)}
+@media (min-width:768px){.sheet__body{padding:var(--sp-5)}}
+
+.sheet__brand{font-size:12px;font-weight:700;color:var(--color-ink-muted);text-transform:uppercase;letter-spacing:.04em}
+.sheet__name{font-size:20px;margin-top:2px;color:var(--color-primary)}
+.sheet__en{font-size:var(--fs-caption);color:var(--color-ink-muted)}
+.sheet__sku{font-size:12px;color:var(--color-ink-muted);margin-top:var(--sp-2)}
+.sheet__badges{display:flex;flex-wrap:wrap;gap:var(--sp-2);margin-top:var(--sp-3)}
+.badge--out{background:rgba(179,38,30,.1);color:var(--color-danger)}
+
+.block{margin-top:var(--sp-5)}
+.block__label{
+  font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:var(--color-ink-muted);margin-bottom:var(--sp-3);
+  display:flex;align-items:center;gap:var(--sp-3);
+}
+.block__label::after{content:"";flex:1;height:1px;background:var(--color-border)}
+
+/* Key specifications */
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-2) var(--sp-4)}
+.spec{display:flex;flex-direction:column;padding:var(--sp-2) 0;border-bottom:1px dashed var(--color-border)}
+.spec__k{font-size:11px;color:var(--color-ink-muted)}
+.spec__v{font-size:13px;font-weight:600}
+
+/* Variant pills */
+.vrow{display:flex;gap:var(--sp-2);overflow-x:auto;padding-bottom:var(--sp-2);scrollbar-width:none}
+.vrow::-webkit-scrollbar{display:none}
+.vpill{
+  flex:none;min-height:var(--tap);min-width:var(--tap);padding:0 var(--sp-4);
+  border:2px solid var(--color-border);border-radius:var(--radius-pill);
+  background:var(--color-white);font-size:var(--fs-caption);font-weight:600;
+  transition:border-color .15s ease,background-color .15s ease,color .15s ease;
+}
+.vpill[aria-pressed="true"]{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-white)}
+
+/* Price */
+.price{
+  margin-top:var(--sp-5);padding:var(--sp-4);
+  background:var(--color-white);border:1px solid var(--color-border);
+  border-radius:var(--radius-card);text-align:center;
+}
+.price__unit{font-size:var(--fs-price);font-weight:700;color:var(--color-accent);line-height:1.2}
+.price__unit small{font-size:var(--fs-caption);font-weight:400;color:var(--color-ink-muted)}
+.price__total{font-size:var(--fs-caption);font-weight:600;margin-top:var(--sp-2)}
+.price__calc{font-size:12px;color:var(--color-ink-muted)}
+.price__note{
+  display:flex;gap:6px;align-items:flex-start;justify-content:center;
+  margin-top:var(--sp-3);font-size:12px;color:var(--color-ink-muted);text-align:left;
+}
+.price__note svg{width:15px;height:15px;flex:none;margin-top:2px}
+
+.sheet__cta{display:flex;flex-direction:column;gap:var(--sp-3);margin-top:var(--sp-4)}
+
+/* Related products */
+.related{display:flex;gap:var(--sp-3);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:var(--sp-2);scrollbar-width:none}
+.related::-webkit-scrollbar{display:none}
+.rel{
+  flex:none;width:132px;scroll-snap-align:start;text-align:left;
+  background:var(--color-white);border:1px solid var(--color-border);
+  border-radius:var(--radius-btn);overflow:hidden;
+}
+.rel__img{aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:var(--color-surface-alt)}
+.rel__img svg{width:42%;height:42%;color:var(--color-primary-light);opacity:.5}
+.rel__body{padding:var(--sp-2)}
+.rel__name{font-size:12px;font-weight:600;line-height:1.3}
+.rel__price{font-size:12px;font-weight:700;color:var(--color-accent);margin-top:2px}
+
+/* Description */
+.feat{margin-top:var(--sp-3)}
+.feat li{display:flex;gap:var(--sp-2);font-size:13px;line-height:1.5;margin-bottom:6px}
+.feat svg{width:15px;height:15px;flex:none;margin-top:4px;color:var(--color-success)}
+.appnote{
+  margin-top:var(--sp-3);padding:var(--sp-3);
+  background:var(--color-surface-alt);border-radius:var(--radius-btn);
+  font-size:13px;line-height:1.5;
+}
+
+/* ============================================================
+   12. PRICE-LIST CAPTURE (PRD 6.8)
+   ============================================================ */
+.pricelist{background:rgba(27,67,50,.05)}
+.pricelist__inner{max-width:520px}
+.pricelist__title{display:flex;align-items:center;gap:var(--sp-3);font-size:var(--fs-h2);color:var(--color-primary);font-family:var(--font-display);font-weight:700;line-height:1.2}
+.pricelist__title svg{width:28px;height:28px;flex:none;color:var(--color-accent)}
+.pricelist form{margin-top:var(--sp-5);display:flex;flex-direction:column;gap:var(--sp-4)}
+
+.done{
+  display:flex;gap:var(--sp-3);align-items:flex-start;
+  margin-top:var(--sp-5);padding:var(--sp-4);
+  background:var(--color-white);border:1px solid var(--color-success);
+  border-radius:var(--radius-card);font-size:var(--fs-caption);line-height:1.5;
+}
+.done svg{width:22px;height:22px;flex:none;color:var(--color-success)}
+
+/* ============================================================
+   13. TRUST STRIP (PRD 6.9)
+   ============================================================ */
+.trust{
+  display:flex;gap:var(--sp-3);overflow-x:auto;
+  scroll-snap-type:x mandatory;scrollbar-width:none;
+  padding-bottom:var(--sp-2);
+  margin-inline:calc(var(--sp-4) * -1);padding-inline:var(--sp-4);
+}
+.trust::-webkit-scrollbar{display:none}
+.tcard{
+  flex:none;width:78%;max-width:290px;scroll-snap-align:start;
+  background:var(--color-surface);border-left:4px solid var(--color-primary-light);
+  border-radius:var(--radius-btn);padding:var(--sp-4);
+  box-shadow:var(--shadow-subtle);
+}
+.tcard svg{width:40px;height:40px;color:var(--color-primary-light);margin-bottom:var(--sp-3)}
+.tcard h3{font-size:var(--fs-caption);color:var(--color-primary)}
+.tcard p{font-size:13px;color:var(--color-ink-muted);margin-top:6px;line-height:1.5}
+@media (min-width:900px){
+  .trust{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible;margin-inline:0;padding-inline:0}
+  .tcard{width:auto;max-width:none}
+}
+
+/* ============================================================
+   14. PROOF GALLERY (PRD 6.10)
+   ============================================================ */
+.gallery{display:flex;flex-direction:column;gap:var(--sp-3)}
+@media (min-width:768px){
+  .gallery{display:block;columns:3;column-gap:var(--sp-4)}
+  .gcard{break-inside:avoid;margin-bottom:var(--sp-4)}
+}
+.gcard{
+  background:var(--color-white);border:1px solid var(--color-border);
+  border-radius:var(--radius-card);overflow:hidden;
+}
+.gcard__ph{
+  aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--sp-2);
+  background:var(--color-surface-alt);color:var(--color-ink-muted);
+}
+.gcard__ph svg{width:38px;height:38px;opacity:.6}
+.gcard__ph span{font-size:12px}
+.gcard__cap{padding:var(--sp-3);font-size:13px;line-height:1.4}
+@media (min-width:768px){
+  .gcard:nth-child(3n+2) .gcard__ph{aspect-ratio:1}
+  .gcard:nth-child(3n) .gcard__ph{aspect-ratio:3/4}
+}
+
+/* ============================================================
+   15. FIND US (PRD 6.11)
+   ============================================================ */
+.find__grid{display:grid;gap:var(--sp-5)}
+@media (min-width:768px){.find__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-7)}}
+.find__line{display:flex;gap:var(--sp-3);align-items:flex-start;margin-bottom:var(--sp-4);font-size:var(--fs-caption);line-height:1.55}
+.find__line svg{width:20px;height:20px;flex:none;color:var(--color-primary-light);margin-top:2px}
+.find__cta{display:flex;flex-direction:column;gap:var(--sp-3)}
+.pending{
+  display:inline-block;margin-left:6px;padding:1px 6px;border-radius:4px;
+  background:var(--color-surface-alt);border:1px dashed var(--color-border);
+  font-size:11px;color:var(--color-ink-muted);letter-spacing:.04em;
+}
+.landmarks{
+  margin-top:var(--sp-4);padding:var(--sp-4);
+  background:var(--color-surface-alt);border-radius:var(--radius-card);
+  font-size:13px;line-height:1.7;
+}
+
+/* ============================================================
+   16. STICKY WHATSAPP BUTTON (PRD 6.12)
+   ============================================================ */
+.fab{
+  position:fixed;right:16px;bottom:16px;z-index:60;
+  width:56px;height:56px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--color-whatsapp);color:var(--color-white);
+  box-shadow:0 4px 14px rgba(0,0,0,.28);
+  animation:fabPulse 1.6s ease-out 2;
+}
+.fab svg{width:30px;height:30px}
+body.is-locked .fab,body.is-locked .fab__chip{display:none}
+@keyframes fabPulse{
+  0%{box-shadow:0 4px 14px rgba(0,0,0,.28),0 0 0 0 rgba(37,211,102,.55)}
+  70%{box-shadow:0 4px 14px rgba(0,0,0,.28),0 0 0 16px rgba(37,211,102,0)}
+  100%{box-shadow:0 4px 14px rgba(0,0,0,.28),0 0 0 0 rgba(37,211,102,0)}
+}
+.fab__chip{
+  position:fixed;right:80px;bottom:30px;z-index:60;
+  padding:8px var(--sp-3);border-radius:var(--radius-pill);
+  background:var(--color-primary);color:var(--color-white);
+  font-size:13px;font-weight:600;white-space:nowrap;
+  box-shadow:var(--shadow-medium);
+  transition:opacity .3s ease,transform .3s ease;
+}
+.fab__chip.is-gone{opacity:0;transform:translateX(8px);pointer-events:none}
+
+/* ============================================================
+   17. FOOTER (PRD 6.13)
+   ============================================================ */
+.footer{
+  background:var(--color-primary);color:var(--color-surface);
+  padding-block:var(--sp-7);
+  padding-bottom:calc(var(--sp-7) + 72px);   /* clear of the sticky button */
+}
+.footer a{text-decoration:underline;text-underline-offset:3px}
+.footer__grid{display:grid;gap:var(--sp-5)}
+@media (min-width:768px){.footer__grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+.footer__name{font-family:var(--font-display);font-weight:700;font-size:var(--fs-h3)}
+.footer p{font-size:var(--fs-caption);line-height:1.6;opacity:.9}
+.footer__legal{
+  margin-top:var(--sp-6);padding-top:var(--sp-4);
+  border-top:1px solid rgba(251,249,244,.2);
+  font-size:12px;opacity:.75;line-height:1.6;
+}
+
+/* ============================================================
+   18. MOTION
+   ============================================================ */
+
+/* Scroll reveal. The .reveal class is applied by JS, never in the markup —
+   if scripting fails the content is simply visible instead of invisible. */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.is-in{opacity:1;transform:none}
+
+/* Language swap: a short cross-fade so the page reads as changing rather
+   than glitching, since the switch itself is instant. */
+@keyframes langFade{from{opacity:.3}to{opacity:1}}
+html.is-langswap main,
+html.is-langswap .header__home,
+html.is-langswap .footer{animation:langFade .22s ease}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms !important;animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;scroll-behavior:auto !important;
+  }
+  /* The blanket rule above would freeze a revealed element at opacity:0. */
+  .reveal{opacity:1 !important;transform:none !important}
+  .fab{animation:none}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= ONBOARDING MODAL (first visit only) ================= -->
+<div class="onboard" id="onboard" role="dialog" aria-modal="true" aria-labelledby="onboardTitle" hidden>
+  <div class="onboard__card">
+    <button type="button" class="onboard__close" data-onboard-dismiss aria-label="बंद करा / Close">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <img class="onboard__logo mr" src="logo-mr.png" loading="lazy" decoding="async" alt="तुषार ट्रेडिंग कंपनी लोगो" width="389" height="144">
+    <img class="onboard__logo en" src="logo-en.png" loading="lazy" decoding="async" alt="Tushar Trading Company Logo" width="418" height="144">
+
+    <h2 class="onboard__title" id="onboardTitle">
+      <span class="mr">स्वागत आहे</span>
+      <span class="en">Welcome</span>
+    </h2>
+    <p class="onboard__lead">
+      <span class="mr">तुमचा नंबर द्या — दर आणि ऑफर थेट WhatsApp वर मिळतील.</span>
+      <span class="en">Leave your number — rates and offers come straight to your WhatsApp.</span>
+    </p>
+
+    <form id="onboardForm" novalidate>
+      <div class="field" id="phoneField">
+        <label class="field__label" for="obPhone">
+          <span class="mr">मोबाईल नंबर</span>
+          <span class="en">Mobile number</span>
+        </label>
+        <div class="field__wrap">
+          <span class="field__prefix">+91</span>
+          <input class="input input--phone" id="obPhone" name="phone" type="tel"
+                 inputmode="numeric" autocomplete="tel-national"
+                 pattern="[6-9][0-9]{9}" placeholder="9876543210"
+                 aria-describedby="obPhoneErr" required>
+          <span class="field__ok" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          </span>
+        </div>
+        <p class="field__error" id="obPhoneErr">
+          <span class="mr">१० अंकी मोबाईल नंबर टाका (६/७/८/९ ने सुरू होणारा).</span>
+          <span class="en">Enter a 10-digit mobile number starting with 6, 7, 8 or 9.</span>
+        </p>
+      </div>
+
+      <div class="field">
+        <span class="field__label">
+          <span class="mr">भाषा निवडा</span>
+          <span class="en">Choose your language</span>
+        </span>
+        <div class="langpick">
+          <button type="button" class="langpick__btn" data-set-lang="mr" lang="mr">मराठी</button>
+          <button type="button" class="langpick__btn" data-set-lang="en" lang="en">English</button>
+        </div>
+      </div>
+
+      <div class="field" id="consentField">
+        <label class="consent">
+          <input type="checkbox" id="obConsent" required>
+          <span>
+            <span class="mr">मला Tushar Trading कडून WhatsApp वर दर आणि ऑफर मिळवायच्या आहेत.</span>
+            <span class="en">I want to receive rates and offers from Tushar Trading on WhatsApp.</span>
+          </span>
+        </label>
+        <p class="field__error" id="obConsentErr">
+          <span class="mr">पुढे जाण्यासाठी संमती द्या.</span>
+          <span class="en">Please tick the consent box to continue.</span>
+        </p>
+      </div>
+
+      <button type="submit" class="btn btn--primary btn--block" style="margin-top:var(--sp-5)">
+        <span class="mr">पुढे चला →</span>
+        <span class="en">Continue →</span>
+      </button>
+
+      <button type="button" class="onboard__skip" data-onboard-dismiss>
+        <span class="mr">नंतर करा</span>
+        <span class="en">Skip for now</span>
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- ============================ HEADER ============================ -->
+<header class="header" id="top">
+  <div class="wrap header__inner">
+    <a href="#top" class="header__home" aria-label="Tushar Trading Company">
+      <span class="logo">
+        <img class="mr" src="logo-mr.png" decoding="async" alt="तुषार ट्रेडिंग कंपनी लोगो" width="389" height="144">
+        <img class="en" src="logo-en.png" decoding="async" alt="Tushar Trading Company Logo" width="418" height="144">
+      </span>
+      <span class="header__loc">
+        <span class="mr">कामती बुद्रुक,<br>ता. मोहोळ, जि. सोलापूर</span>
+        <span class="en">Kamati Budruk,<br>Tal. Mohol, Dist. Solapur</span>
+      </span>
+    </a>
+
+    <div class="langtoggle" role="group" aria-label="Language / भाषा">
+      <button type="button" class="langtoggle__btn" data-set-lang="mr" lang="mr">मराठी</button>
+      <button type="button" class="langtoggle__btn" data-set-lang="en" lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============================ HERO ============================ -->
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <div class="hero__film">
+        <!-- The poster paints immediately and stays put if the video never
+             arrives, so no JS is needed for the fallback. -->
+        <video class="hero__video" id="heroFilm"
+               data-src="store-film.mp4"
+               poster="store-film-poster.jpg"
+               autoplay muted loop playsinline preload="none"
+               aria-label="तुषार ट्रेडिंग कंपनी दुकान / Tushar Trading Company store"></video>
+        <noscript><img src="store-film-poster.jpg" alt="Tushar Trading Company store" width="1280" height="720"></noscript>
+      </div>
+
+      <div class="hero__copy">
+        <h1>
+          <span class="mr">शेतीसाठी आणि बांधकामासाठी — सर्व एकाच ठिकाणी.</span>
+          <span class="en">Everything for your farm and your site.</span>
+        </h1>
+        <p class="hero__sub">
+          <span class="mr">सोलापूर–पंढरपूर रोडवरील एकच काउंटर — असली ब्रँड, आज स्टॉकमध्ये.</span>
+          <span class="en">One counter on the Solapur–Pandharpur road — genuine brands, in stock today.</span>
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#" data-wa="hero">
+            <span class="mr">WhatsApp वर दर विचारा</span>
+            <span class="en">Ask a rate on WhatsApp</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 016.9 12.4l-.3.5.9 3-3.1-.9-.5.3a8.1 8.1 0 11-3.9-15.3zm-3.7 4.3c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3s-1.2-.6-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4z"/></svg>
+          </a>
+          <a class="hero__dir" href="https://www.google.com/maps/dir/?api=1&destination=Kamati+Budruk%2C+Mohol%2C+Solapur%2C+Maharashtra" target="_blank" rel="noopener" data-event="directions_click">
+            <span class="mr">दुकानाचा पत्ता पहा →</span>
+            <span class="en">Get directions →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== DEALERSHIP WALL ====================== -->
+  <section class="section section--alt" id="brands">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">
+          <span class="mr">आमच्याकडे मिळणारे अधिकृत ब्रँड</span>
+          <span class="en">Our authorised brands</span>
+        </h2>
+        <p class="section__sub">
+          <span class="mr">१२+ ब्रँडचे अधिकृत डीलर — सीलबंद, असली माल, वॉरंटीसह</span>
+          <span class="en">Authorised dealer of 12+ brands — sealed genuine stock, with warranty</span>
+        </p>
+      </div>
+
+      <div class="brands__group">
+        <p class="brands__grouplabel">
+          <span class="mr">शेती</span><span class="en">Agriculture</span>
+        </p>
+        <div class="brands__grid" id="brandsAgri"></div>
+      </div>
+
+      <div class="brands__group">
+        <p class="brands__grouplabel">
+          <span class="mr">बांधकाम</span><span class="en">Construction</span>
+        </p>
+        <div class="brands__grid" id="brandsCons"></div>
+      </div>
+
+      <p class="section__sub" style="margin-top:var(--sp-4)">
+        <span class="mr">सर्व ब्रँड नावे व लोगो त्यांच्या संबंधित मालकांची मालमत्ता आहेत.</span>
+        <span class="en">All brand names and logos are the property of their respective owners.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ======================== TWO DOORWAYS ======================== -->
+  <section class="section" id="doorways">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">
+          <span class="mr">तुम्हाला काय हवं आहे?</span>
+          <span class="en">What are you looking for?</span>
+        </h2>
+      </div>
+
+      <div class="doors">
+        <a class="door" href="#agriculture" data-door="agriculture">
+          <svg class="door__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 21v-8"/><path d="M12 13c0-3.9 3.1-7 7-7 0 3.9-3.1 7-7 7z"/><path d="M12 16c0-3-2.5-5.5-5.5-5.5C6.5 13.5 9 16 12 16z"/>
+          </svg>
+          <span class="door__title">
+            <span class="mr">शेतीसाठी<small>Agriculture</small></span>
+            <span class="en">Agriculture<small>शेतीसाठी</small></span>
+          </span>
+          <span class="door__list">
+            <span class="mr">पंप · पाईप · ठिबक · तुषार · फवारणी पंप · फिटिंग · फिल्टर · टाकी</span>
+            <span class="en">Pumps · Pipes · Drip · Sprinklers · Sprayers · Fittings · Filters · Tanks</span>
+          </span>
+          <span class="door__go">
+            <span class="mr">पहा →</span><span class="en">Browse →</span>
+          </span>
+        </a>
+
+        <a class="door door--construction" href="#construction" data-door="construction">
+          <svg class="door__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M10 21v-5h4v5"/><path d="M9 11h1M14 11h1"/>
+          </svg>
+          <span class="door__title">
+            <span class="mr">बांधकामासाठी<small>Construction</small></span>
+            <span class="en">Construction<small>बांधकामासाठी</small></span>
+          </span>
+          <span class="door__list">
+            <span class="mr">सिमेंट · स्टील · इलेक्ट्रिकल · प्लंबिंग · केमिकल्स · हार्डवेअर</span>
+            <span class="en">Cement · Steel · Electricals · Plumbing · Chemicals · Hardware</span>
+          </span>
+          <span class="door__go">
+            <span class="mr">पहा →</span><span class="en">Browse →</span>
+          </span>
+        </a>
+      </div>
+
+      <p class="delivery">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V7h11v9"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+        <span>
+          <span class="mr">बांधकाम साहित्य: १० किमी परिसरात मोफत डिलिव्हरी</span>
+          <span class="en">Construction material: free delivery within 10 km</span>
+        </span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================ CATALOG ============================ -->
+  <!-- One section per doorway; both are hidden until a doorway is tapped.
+       Contents are rendered from the PRODUCTS data by renderCatalog(). -->
+
+  <section class="section section--alt catalog" id="agriculture" hidden aria-labelledby="agriTitle">
+    <div class="wrap">
+      <div class="catalog__bar">
+        <button type="button" class="catalog__back" data-catalog-close>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          <span class="mr">मागे</span><span class="en">Back</span>
+        </button>
+        <h2 class="catalog__title" id="agriTitle">
+          <span class="mr">शेतीसाठी उत्पादने<small>Agricultural Products</small></span>
+          <span class="en">Agricultural Products<small>शेतीसाठी उत्पादने</small></span>
+        </h2>
+      </div>
+
+      <label class="search">
+        <span class="sr-only">Search products / उत्पादन शोधा</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input class="input" type="search" data-search="agriculture"
+               placeholder="उत्पादन शोधा... / Search products...">
+      </label>
+
+      <div class="cats" data-cats="agriculture"></div>
+      <div class="pgrid" data-products="agriculture"></div>
+
+      <p class="pnote">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+        <span>
+          <span class="mr">दर अंदाजे आहेत. अंतिम दर दुकानात उपलब्ध.</span>
+          <span class="en">Prices are indicative. Final rates available at store.</span>
+        </span>
+      </p>
+    </div>
+  </section>
+
+  <section class="section catalog" id="construction" hidden aria-labelledby="consTitle">
+    <div class="wrap">
+      <div class="catalog__bar">
+        <button type="button" class="catalog__back" data-catalog-close>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          <span class="mr">मागे</span><span class="en">Back</span>
+        </button>
+        <h2 class="catalog__title" id="consTitle">
+          <span class="mr">बांधकाम साहित्य<small>Construction Material</small></span>
+          <span class="en">Construction Material<small>बांधकाम साहित्य</small></span>
+        </h2>
+      </div>
+
+      <label class="search">
+        <span class="sr-only">Search products / उत्पादन शोधा</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input class="input" type="search" data-search="construction"
+               placeholder="उत्पादन शोधा... / Search products...">
+      </label>
+
+      <div class="cats" data-cats="construction"></div>
+      <div class="pgrid" data-products="construction"></div>
+
+      <p class="pnote">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+        <span>
+          <span class="mr">दर अंदाजे आहेत. अंतिम दर दुकानात उपलब्ध.</span>
+          <span class="en">Prices are indicative. Final rates available at store.</span>
+        </span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ====================== PRICE-LIST CAPTURE ====================== -->
+  <section class="section pricelist" id="pricelist">
+    <div class="wrap pricelist__inner">
+      <h2 class="pricelist__title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+        <span>
+          <span class="mr">आजची दरसूची मिळवा</span>
+          <span class="en">Get today's price list</span>
+        </span>
+      </h2>
+      <p class="section__sub">
+        <span class="mr">नाव आणि मोबाईल नंबर द्या, दरसूची WhatsApp वर मिळवा.</span>
+        <span class="en">Enter your name and mobile number to receive it on WhatsApp.</span>
+      </p>
+
+      <form id="priceForm" novalidate>
+        <div class="field" id="plNameField" style="margin-top:0">
+          <label class="field__label" for="plName">
+            <span class="mr">तुमचे नाव</span><span class="en">Your name</span>
+          </label>
+          <input class="input" id="plName" name="name" type="text" autocomplete="name"
+                 aria-describedby="plNameErr" required>
+          <p class="field__error" id="plNameErr">
+            <span class="mr">कृपया तुमचे नाव लिहा.</span>
+            <span class="en">Please enter your name.</span>
+          </p>
+        </div>
+
+        <div class="field" id="plPhoneField" style="margin-top:0">
+          <label class="field__label" for="plPhone">
+            <span class="mr">मोबाईल नंबर</span><span class="en">Mobile number</span>
+          </label>
+          <div class="field__wrap">
+            <span class="field__prefix">+91</span>
+            <input class="input input--phone" id="plPhone" name="phone" type="tel"
+                   inputmode="numeric" autocomplete="tel-national"
+                   pattern="[6-9][0-9]{9}" placeholder="9876543210"
+                   aria-describedby="plPhoneErr" required>
+            <span class="field__ok" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+          </div>
+          <p class="field__error" id="plPhoneErr">
+            <span class="mr">१० अंकी मोबाईल नंबर टाका (६/७/८/९ ने सुरू होणारा).</span>
+            <span class="en">Enter a 10-digit mobile number starting with 6, 7, 8 or 9.</span>
+          </p>
+        </div>
+
+        <div class="field" id="plConsentField" style="margin-top:0">
+          <label class="consent" style="margin-top:0">
+            <input type="checkbox" id="plConsent" required>
+            <span>
+              <span class="mr">क्रमांक दिल्याने Tushar Trading कडून WhatsApp संदेश येण्यास संमती मिळते.</span>
+              <span class="en">Submitting your number consents to WhatsApp messages from Tushar Trading.</span>
+            </span>
+          </label>
+          <p class="field__error" id="plConsentErr">
+            <span class="mr">पुढे जाण्यासाठी संमती द्या.</span>
+            <span class="en">Please tick the consent box to continue.</span>
+          </p>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--block">
+          <span class="mr">दरसूची मिळवा</span>
+          <span class="en">Get price list</span>
+        </button>
+      </form>
+
+      <div class="done" id="priceDone" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+        <span>
+          <span class="mr">दरसूची WhatsApp वर पाठवली जाईल.</span>
+          <span class="en">The price list will be sent to you on WhatsApp.</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TRUST STRIP ========================= -->
+  <section class="section section--alt" id="why">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">
+          <span class="mr">शेतकरी आमच्याकडेच का येतात</span>
+          <span class="en">Why farmers choose us</span>
+        </h2>
+      </div>
+      <div class="trust" id="trustStrip"></div>
+    </div>
+  </section>
+
+  <!-- ======================== PROOF GALLERY ======================== -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">
+          <span class="mr">आमची कामं</span>
+          <span class="en">Our work</span>
+        </h2>
+        <p class="section__sub">
+          <span class="mr">मोहोळ, मंगळवेढा, सांगोला आणि सोलापूर तालुक्यांमधील इंस्टॉलेशन</span>
+          <span class="en">Installations across Mohol, Mangalwedha, Sangola and Solapur talukas</span>
+        </p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <!-- =========================== FIND US =========================== -->
+  <section class="section section--alt" id="findus">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">
+          <span class="mr">आम्हाला भेटा</span>
+          <span class="en">Find us</span>
+        </h2>
+      </div>
+
+      <div class="find__grid">
+        <div>
+          <p class="find__line">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.3 7-11a7 7 0 10-14 0c0 5.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span>
+              <span class="mr">कामती बुद्रुक, ता. मोहोळ, जि. सोलापूर, महाराष्ट्र<br>सोलापूर–पंढरपूर रोड (NH-166)</span>
+              <span class="en">Kamati Budruk, Tal. Mohol, Dist. Solapur, Maharashtra<br>On the Solapur–Pandharpur road (NH-166)</span>
+            </span>
+          </p>
+
+          <p class="find__line">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span>
+              <span class="mr">वेळेसाठी आम्हाला फोन करा</span>
+              <span class="en">Call us for opening hours</span>
+              <span class="pending">HOURS PENDING</span>
+            </span>
+          </p>
+
+          <p class="find__line">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V7h11v9"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+            <span>
+              <span class="mr"><strong>शेती साहित्य:</strong> ~७० किमी पर्यंत पेड डिलिव्हरी<br><strong>बांधकाम साहित्य:</strong> १० किमी परिसरात मोफत डिलिव्हरी</span>
+              <span class="en"><strong>Agriculture:</strong> paid delivery up to ~70 km<br><strong>Construction:</strong> free delivery within 10 km</span>
+            </span>
+          </p>
+
+          <div class="landmarks">
+            <strong><span class="mr">अंतर</span><span class="en">Distances</span></strong><br>
+            <span class="mr">सोलापूर शहरापासून ~२५ किमी पश्चिम<br>मोहोळ पासून ~१९ किमी<br>कुरूळ पासून ~७ किमी</span>
+            <span class="en">~25 km west of Solapur city<br>~19 km from Mohol town<br>~7 km from Kurul</span>
+          </div>
+        </div>
+
+        <div class="find__cta">
+          <a class="btn btn--primary btn--block" data-event="directions_click" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/dir/?api=1&destination=Kamati+Budruk%2C+Mohol%2C+Solapur%2C+Maharashtra">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.3 7-11a7 7 0 10-14 0c0 5.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span class="mr">Google Maps दिशा पहा</span>
+            <span class="en">Get directions</span>
+          </a>
+          <a class="btn btn--outline btn--block" href="tel:+919999999999" data-event="call_click">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2.2 2A16 16 0 013 5.2 2 2 0 015 3z"/></svg>
+            <span class="mr">फोन करा</span>
+            <span class="en">Call us</span>
+          </a>
+          <a class="btn btn--whatsapp btn--block" href="#" data-wa="findus">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 016.9 12.4l-.3.5.9 3-3.1-.9-.5.3a8.1 8.1 0 11-3.9-15.3zm-3.7 4.3c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3s-1.2-.6-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4z"/></svg>
+            <span class="mr">WhatsApp करा</span>
+            <span class="en">WhatsApp us</span>
+          </a>
+          <p class="section__sub" style="text-align:center">
+            <span class="mr">फोन नंबर लवकरच अपडेट होईल.</span>
+            <span class="en">Phone number to be updated shortly.</span>
+            <span class="pending">NUMBER PENDING</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==================== STICKY WHATSAPP BUTTON ==================== -->
+<span class="fab__chip" id="fabChip" aria-hidden="true">
+  <span class="mr">WhatsApp करा →</span>
+  <span class="en">WhatsApp us →</span>
+</span>
+<a class="fab" href="#" data-wa="sticky" aria-label="WhatsApp करा / WhatsApp us">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 016.9 12.4l-.3.5.9 3-3.1-.9-.5.3a8.1 8.1 0 11-3.9-15.3zm-3.7 4.3c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3s-1.2-.6-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4z"/></svg>
+</a>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <p class="footer__name">
+          <span class="mr">तुषार ट्रेडिंग कंपनी</span>
+          <span class="en">Tushar Trading Company</span>
+        </p>
+        <p style="margin-top:var(--sp-2)">
+          <span class="mr">कामती बुद्रुक, ता. मोहोळ, जि. सोलापूर, महाराष्ट्र<br>सोलापूर–पंढरपूर रोड (NH-166)</span>
+          <span class="en">Kamati Budruk, Tal. Mohol, Dist. Solapur, Maharashtra<br>On the Solapur–Pandharpur road (NH-166)</span>
+        </p>
+      </div>
+      <div>
+        <p>
+          <a href="mailto:tushartradingco10@gmail.com">tushartradingco10@gmail.com</a><br>
+          <a href="tel:+919999999999">+91 99999 99999</a>
+          <span class="pending">PENDING</span>
+        </p>
+        <p style="margin-top:var(--sp-3)">
+          <a href="#doorways"><span class="mr">उत्पादने पहा</span><span class="en">Browse products</span></a> ·
+          <a href="#findus"><span class="mr">आम्हाला भेटा</span><span class="en">Find us</span></a>
+        </p>
+      </div>
+    </div>
+
+    <p class="footer__legal">
+      <span class="mr">सर्व दर अंदाजे आहेत आणि बदलू शकतात. अंतिम दरासाठी दुकानाशी संपर्क साधा.</span>
+      <span class="en">All prices are indicative and subject to change. Contact the store for final rates.</span>
+      <br>
+      © 2025–2026 Tushar Trading Company.
+      <span class="mr">सर्व ब्रँड नावे व लोगो त्यांच्या संबंधित मालकांची मालमत्ता आहेत.</span>
+      <span class="en">All brand names and logos are property of their respective owners.</span>
+    </p>
+  </div>
+</footer>
+
+<!-- ==================== PRODUCT DETAIL SHEET ==================== -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetName" hidden>
+  <div class="sheet__panel" id="sheetPanel">
+    <div class="sheet__grab" id="sheetGrab" aria-hidden="true"></div>
+    <!-- The header toggle sits behind this overlay, so the sheet carries its own. -->
+    <div class="langtoggle langtoggle--sheet" role="group" aria-label="Language / भाषा">
+      <button type="button" class="langtoggle__btn" data-set-lang="mr" lang="mr">मराठी</button>
+      <button type="button" class="langtoggle__btn" data-set-lang="en" lang="en">EN</button>
+    </div>
+    <button type="button" class="sheet__close" data-sheet-close aria-label="बंद करा / Close">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div id="sheetContent"></div>
+  </div>
+</div>
+
+<!-- ============================ SCRIPT ============================ -->
+<script>
+(function(){
+  'use strict';
+
+  var root = document.documentElement;
+  var LANG_KEY = 'ttc_lang', ONBOARD_KEY = 'ttc_onboarded';
+
+  /* localStorage is unavailable in some in-app browsers and private modes;
+     the site must keep working when it throws. */
+  function store(key, val){
+    try{ if(val === undefined) return localStorage.getItem(key);
+         localStorage.setItem(key, val); }catch(e){ return null; }
+  }
+
+  /* ---------------------------------------------------------------
+     LANGUAGE
+     --------------------------------------------------------------- */
+  function setLang(lang, persist){
+    if(lang !== 'mr' && lang !== 'en') lang = 'mr';
+    root.setAttribute('data-lang', lang);
+    root.setAttribute('lang', lang);          /* screen readers + search engines */
+    if(persist !== false) store(LANG_KEY, lang);
+    /* analytics hook: track('language_toggle', {to_lang: lang}); */
+  }
+
+  /* Short cross-fade on switch. Restarting the animation needs the class off
+     for a frame, hence the rAF. */
+  function flashLang(){
+    root.classList.remove('is-langswap');
+    requestAnimationFrame(function(){ root.classList.add('is-langswap'); });
+    setTimeout(function(){ root.classList.remove('is-langswap'); }, 300);
+  }
+  setLang(store(LANG_KEY) || 'mr', false);    /* Marathi is the default */
+
+  /* One delegated listener covers the header toggle and the modal's picker. */
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-set-lang]');
+    if(!b) return;
+    var next = b.getAttribute('data-set-lang');
+    if(next !== root.getAttribute('data-lang')) flashLang();
+    setLang(next);
+  });
+
+  /* ---------------------------------------------------------------
+     WHATSAPP DEEP LINKS
+     One number, one builder. Messages are looked up at click time so
+     they always match the language currently on screen.
+     --------------------------------------------------------------- */
+  var WA_NUMBER = '919999999999';             /* PENDING: real WhatsApp Business number */
+
+  var WA_MSG = {
+    hero:    {mr:'नमस्कार, दर हवा आहे —',                          en:'Hello, I need a rate for —'},
+    sticky:  {mr:'नमस्कार —',                                       en:'Hello —'},
+    findus:  {mr:'नमस्कार, मला तुमच्या दुकानाबद्दल माहिती हवी आहे.', en:"Hello, I'd like to know about your store."},
+    construction:{mr:'नमस्कार, मला बांधकाम साहित्याबद्दल विचारायचे आहे.', en:'Hello, I have a question about construction material.'}
+  };
+
+  /* The source tag rides along in the message text — wa.me forwards nothing
+     else, and it lets the owner see which section produced each enquiry. */
+  function waLink(text, source){
+    return 'https://wa.me/' + WA_NUMBER + '?text=' +
+           encodeURIComponent(text + '\n\n#' + source);
+  }
+  window.waLink = waLink;
+
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('[data-wa]');
+    if(!a) return;
+    var key = a.getAttribute('data-wa');
+    var msg = WA_MSG[key];
+    if(!msg) return;
+    e.preventDefault();
+    /* analytics hook: track('whatsapp_click', {source_section: key}); */
+    window.open(waLink(msg[root.getAttribute('data-lang')] || msg.mr, key), '_blank', 'noopener');
+  });
+
+  /* ---------------------------------------------------------------
+     DEALERSHIP WALL
+     Placeholder tiles until the dealership logo artwork arrives — each
+     .brand__mark simply becomes an <img>, nothing else changes.
+     --------------------------------------------------------------- */
+  var BRANDS = {
+    agri: [
+      {name:'KSB',             color:'#0B5FA5'},
+      {name:'KBR Pumps',       color:'#134E7A'},
+      {name:'Swastik Pipes',   color:'#1B6E3A'},
+      {name:'Finolex Plasson', color:'#0E7C86'},
+      {name:'RDK Plast',       color:'#2D6A4F'},
+      {name:'Superjet',        color:'#3A7D2C'}
+    ],
+    cons: [
+      {name:'Ultratech',   color:'#164C86'},
+      {name:'Vicat',       color:'#7A2E2E'},
+      {name:'Polad Steel', color:'#4A4A4A'},
+      {name:'TATA Shakti', color:'#1A4C8B'},
+      {name:'TATA Wireon', color:'#245C9E'},
+      {name:'Lisha',       color:'#A8531A'}
+    ]
+  };
+
+  var SHIELD = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.4 9-8 11-4.6-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg>';
+
+  function renderBrands(el, list){
+    el.innerHTML = list.map(function(b){
+      return '<div class="brand">' +
+               '<span class="brand__mark" style="background:' + b.color + '">' + b.name + '</span>' +
+               '<span class="brand__name">' + b.name + '</span>' +
+               '<span class="badge">' + SHIELD +
+                 '<span class="mr">अधिकृत डीलर</span><span class="en">Authorised Dealer</span>' +
+               '</span>' +
+             '</div>';
+    }).join('');
+  }
+  renderBrands(document.getElementById('brandsAgri'), BRANDS.agri);
+  renderBrands(document.getElementById('brandsCons'), BRANDS.cons);
+
+  /* ---------------------------------------------------------------
+     STICKY HEADER — compact after a short scroll
+     --------------------------------------------------------------- */
+  var header = document.querySelector('.header');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      header.classList.toggle('is-compact', window.scrollY > 60);
+      ticking = false;
+    });
+  }, {passive:true});
+
+  /* ---------------------------------------------------------------
+     ONBOARDING MODAL — encouraged, never mandatory
+     --------------------------------------------------------------- */
+  var modal   = document.getElementById('onboard');
+  var form    = document.getElementById('onboardForm');
+  var phone   = document.getElementById('obPhone');
+  var consent = document.getElementById('obConsent');
+
+  function openModal(){
+    modal.hidden = false;
+    document.body.classList.add('is-locked');
+    setTimeout(function(){ phone.focus({preventScroll:true}); }, 60);
+  }
+
+  function closeModal(){
+    modal.classList.add('is-closing');
+    document.body.classList.remove('is-locked');
+    setTimeout(function(){ modal.hidden = true; modal.classList.remove('is-closing'); }, 200);
+  }
+
+  /* Digits only, so neither the numeric keypad nor a paste can produce an
+     unparseable value. People routinely paste their number with the country
+     code or a leading zero attached — keep the last 10 digits that matter
+     rather than storing a silently wrong number in the lead list. */
+  function normalisePhone(el){
+    var v = el.value.replace(/\D/g, '');
+    if(v.length > 10 && v.slice(0, 2) === '91') v = v.slice(2);
+    if(v.length > 10 && v.charAt(0) === '0') v = v.slice(1);
+    el.value = v.slice(0, 10);
+  }
+
+  phone.addEventListener('input', function(){
+    normalisePhone(phone);
+    document.getElementById('phoneField').classList.remove('has-error');
+  });
+  consent.addEventListener('change', function(){
+    document.getElementById('consentField').classList.remove('has-error');
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var okPhone = /^[6-9]\d{9}$/.test(phone.value);
+    var okConsent = consent.checked;
+    document.getElementById('phoneField').classList.toggle('has-error', !okPhone);
+    document.getElementById('consentField').classList.toggle('has-error', !okConsent);
+    if(!okPhone || !okConsent){ (okPhone ? consent : phone).focus(); return; }
+
+    var lead = {
+      phone: phone.value,
+      language: root.getAttribute('data-lang'),
+      whatsapp_consent: true,
+      consent_timestamp: new Date().toISOString(),
+      source: 'website_onboarding'
+    };
+    store('ttc_lead', JSON.stringify(lead));   /* re-used to pre-fill the price-list form */
+    /* BACKEND: POST `lead` to the Google Sheets / Formspree endpoint here. */
+    /* analytics hook: track('onboarding_complete', {language: lead.language}); */
+
+    store(ONBOARD_KEY, '1');
+    prefillPriceList();   /* carry the number down to the price-list form now,
+                             not only on the next visit */
+    closeModal();
+  });
+
+  document.addEventListener('click', function(e){
+    if(e.target.closest('[data-onboard-dismiss]')){
+      store(ONBOARD_KEY, '1');
+      /* analytics hook: track('onboarding_skip'); */
+      closeModal();
+      return;
+    }
+    if(e.target === modal){ store(ONBOARD_KEY, '1'); closeModal(); }   /* tap outside */
+  });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && !modal.hidden){ store(ONBOARD_KEY, '1'); closeModal(); }
+  });
+
+  if(!store(ONBOARD_KEY)) openModal();
+
+  /* ===============================================================
+     CATALOG DATA
+     Icons are inline paths so the whole catalog costs zero requests.
+     =============================================================== */
+  var S = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">';
+  var ICONS = {
+    pump:    S+'<rect x="3" y="10" width="9" height="8" rx="1"/><path d="M12 12h4a3 3 0 003-3V5"/><path d="M7 10V6h4"/><path d="M5 18v2M10 18v2"/></svg>',
+    pipe:    S+'<path d="M3 8h11a4 4 0 014 4v8"/><path d="M3 5v6M14 16h8"/></svg>',
+    drop:    S+'<path d="M12 3s6 6.4 6 10.4A6 6 0 016 13.4C6 9.4 12 3 12 3z"/><path d="M9.5 14a2.5 2.5 0 002.5 2.5"/></svg>',
+    filter:  S+'<path d="M4 5h16l-6 7v6l-4 2v-8z"/></svg>',
+    wrench:  S+'<path d="M15 4a5 5 0 00-4.6 7L4 17.4 6.6 20l6.4-6.4A5 5 0 0020 9l-3 1-2-2z"/></svg>',
+    sprayer: S+'<rect x="7" y="9" width="8" height="12" rx="2"/><path d="M9 9V5h4v4"/><path d="M15 6h4M19 6l-2 3"/></svg>',
+    tank:    S+'<path d="M5 8h14v11a2 2 0 01-2 2H7a2 2 0 01-2-2z"/><ellipse cx="12" cy="8" rx="7" ry="2.5"/><path d="M9 13h6"/></svg>',
+    tool:    S+'<path d="M4 20l7-7"/><path d="M14 4l6 6-3 3-6-6z"/><path d="M11 7L8 4H4v4l3 3"/></svg>',
+    bag:     S+'<path d="M6 7h12l1 13a1 1 0 01-1 1H6a1 1 0 01-1-1z"/><path d="M9 7V5a3 3 0 016 0v2"/><path d="M9 12h6"/></svg>',
+    bar:     S+'<path d="M4 18L18 4M8 20L20 8"/><circle cx="5" cy="19" r="1.6"/><circle cx="19" cy="5" r="1.6"/></svg>',
+    plug:    S+'<path d="M9 3v6M15 3v6"/><path d="M6 9h12v3a6 6 0 01-6 6 6 6 0 01-6-6z"/><path d="M12 18v3"/></svg>',
+    bottle:  S+'<path d="M10 3h4v3l2 3v11a1 1 0 01-1 1H9a1 1 0 01-1-1V9l2-3z"/><path d="M8 13h8"/></svg>',
+    tap:     S+'<path d="M4 12h6v8H4z"/><path d="M10 14h4a4 4 0 004-4V6"/><path d="M15 6h6"/></svg>',
+    hammer:  S+'<path d="M13 4l7 7-3 3-7-7z"/><path d="M10 7L3 14l4 4 7-7"/></svg>'
+  };
+  function icon(name){ return ICONS[name] || ICONS.tool; }
+
+  var CATS = {
+    agriculture:[
+      {id:'pumps',      mr:'पंप',              en:'Water Pumps',      icon:'pump'},
+      {id:'pipes',      mr:'पाईप',             en:'Pipes',            icon:'pipe'},
+      {id:'drip',       mr:'ठिबक व तुषार',      en:'Micro Irrigation', icon:'drop'},
+      {id:'filters',    mr:'फिल्टर व व्हॉल्व्ह', en:'Filters & Valves', icon:'filter'},
+      {id:'fittings',   mr:'फिटिंग व स्पेअर्स',  en:'Fittings & Spares',icon:'wrench'},
+      {id:'sprayers',   mr:'फवारणी पंप',        en:'Sprayers',         icon:'sprayer'},
+      {id:'tanks',      mr:'पाण्याच्या टाक्या',  en:'Water Tanks',      icon:'tank'},
+      {id:'tools',      mr:'शेती अवजारे',       en:'Tools & Hardware', icon:'tool'}
+    ],
+    construction:[
+      {id:'cement',     mr:'सिमेंट',           en:'Cement',                icon:'bag'},
+      {id:'steel',      mr:'स्टील व वायर',     en:'Steel & Wire',          icon:'bar'},
+      {id:'electricals',mr:'इलेक्ट्रिकल',      en:'Electricals',           icon:'plug'},
+      {id:'chemicals',  mr:'बांधकाम केमिकल्स', en:'Construction Chemicals',icon:'bottle'},
+      {id:'plumbing',   mr:'प्लंबिंग व सॅनिटरी',en:'Plumbing & Sanitary',   icon:'tap'},
+      {id:'hardware',   mr:'हार्डवेअर',        en:'Hardware',              icon:'hammer'}
+    ]
+  };
+
+  /* Starter catalog. Phase 5 fills this out from the owner's price sheet;
+     the shape is the JSON template in PRD 15.
+     Pricing model: exactly one variant option carries `price` (the unit rate);
+     any option may carry `qty`, which multiplies into the total. */
+  var PRODUCTS = [
+    {
+      id:'AGR-DRIP-001', cat:'agriculture', sub:'drip', icon:'drop',
+      brand:'Finolex Plasson', mr:'ठिबक लॅटरल', en:'Drip Lateral', sku:'FP-LAT-16',
+      stock:true, unit:{mr:'मीटर',en:'metre'},
+      specs:[
+        {mr:'व्यास',en:'Diameter',v:'16 mm'},
+        {mr:'जाडी',en:'Wall thickness',v:'0.4 mm'},
+        {mr:'ड्रिपर अंतर',en:'Dripper spacing',v:'30 cm'},
+        {mr:'प्रवाह',en:'Flow rate',v:'2 LPH'}
+      ],
+      variants:[
+        {id:'size',   mr:'आकार निवडा', en:'Select Size',   opts:[{l:'12mm',price:2.90},{l:'16mm',price:3.50},{l:'20mm',price:4.80}], def:1},
+        {id:'length', mr:'लांबी निवडा', en:'Select Length', opts:[{l:'100 m',qty:100},{l:'200 m',qty:200},{l:'500 m',qty:500}], def:1}
+      ],
+      desc:{mr:'ठिबक सिंचनासाठी लॅटरल पाईप. ऊस, डाळिंब, द्राक्ष अशा सर्व पिकांना पाणी थेट मुळाशी.',
+            en:'Lateral pipe for drip irrigation — water goes straight to the root zone.'},
+      features:[
+        {mr:'UV स्थिर — उन्हात खराब होत नाही',en:'UV stabilised — holds up in full sun'},
+        {mr:'गळती होत नाही',en:'Leak-proof connections'},
+        {mr:'वळवायला सोपे',en:'Flexible, easy to lay'},
+        {mr:'सर्व स्टँडर्ड फिटिंग्जसोबत चालते',en:'Works with standard fittings'}
+      ],
+      app:{mr:'ऊस, डाळिंब, द्राक्ष — सर्व पिकांसाठी योग्य.',en:'Suitable for sugarcane, pomegranate and grapes.'}
+    },
+    {
+      id:'AGR-PUMP-001', cat:'agriculture', sub:'pumps', icon:'pump',
+      brand:'KSB', mr:'सबमर्सिबल पंप', en:'Submersible Pump', sku:'KSB-SUB-V4',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[
+        {mr:'फेज',en:'Phase',v:'Single'},
+        {mr:'हेड',en:'Head',v:'40–110 m'},
+        {mr:'डिस्चार्ज',en:'Discharge',v:'50–110 LPM'},
+        {mr:'आउटलेट',en:'Outlet',v:'1¼ inch'}
+      ],
+      variants:[
+        {id:'hp', mr:'HP निवडा', en:'Select HP', opts:[{l:'1 HP',price:11500},{l:'1.5 HP',price:14200},{l:'2 HP',price:17800},{l:'3 HP',price:23500}], def:0}
+      ],
+      desc:{mr:'बोअरवेलसाठी V4 सबमर्सिबल पंप. दुरुस्ती आमच्याच दुकानात.',
+            en:'V4 submersible pump for borewells. Serviced in-house at our counter.'},
+      features:[
+        {mr:'तांब्याची वायंडिंग',en:'Copper winding'},
+        {mr:'स्टेनलेस स्टील बॉडी',en:'Stainless steel body'},
+        {mr:'ड्राय-रन संरक्षणासोबत वापरता येतो',en:'Works with dry-run protection'},
+        {mr:'दुरुस्ती व स्पेअर्स आमच्याकडे',en:'Service and spares at our counter'}
+      ],
+      app:{mr:'बोअरवेल — ४० ते ११० मीटर खोलीसाठी.',en:'Borewells from 40 m to 110 m depth.'}
+    },
+    {
+      id:'AGR-PIPE-001', cat:'agriculture', sub:'pipes', icon:'pipe',
+      brand:'Swastik Pipes', mr:'PVC पाईप', en:'PVC Pipe', sku:'SW-PVC-ISI',
+      stock:true, unit:{mr:'फूट',en:'ft'},
+      specs:[
+        {mr:'मटेरियल',en:'Material',v:'uPVC'},
+        {mr:'दाब',en:'Pressure',v:'6 kg/cm²'},
+        {mr:'लांबी',en:'Length',v:'20 ft'},
+        {mr:'मार्किंग',en:'Marking',v:'ISI'}
+      ],
+      variants:[
+        {id:'size',   mr:'आकार निवडा', en:'Select Size',   opts:[{l:'½ inch',price:45},{l:'¾ inch',price:65},{l:'1 inch',price:95},{l:'1½ inch',price:155},{l:'2 inch',price:210}], def:2},
+        {id:'length', mr:'लांबी निवडा', en:'Select Length', opts:[{l:'10 ft',qty:10},{l:'20 ft',qty:20}], def:1}
+      ],
+      desc:{mr:'ISI मार्क uPVC पाईप — पाणीपुरवठा आणि सिंचनासाठी.',
+            en:'ISI-marked uPVC pipe for water supply and irrigation lines.'},
+      features:[
+        {mr:'ISI मार्क',en:'ISI marked'},
+        {mr:'गंज लागत नाही',en:'Rust-free'},
+        {mr:'जोड मजबूत',en:'Strong solvent joints'}
+      ],
+      app:{mr:'बोअरवेल ते शेत — मुख्य लाईनसाठी.',en:'Main line from borewell to field.'}
+    },
+    {
+      id:'AGR-FILT-001', cat:'agriculture', sub:'filters', icon:'filter',
+      brand:'RDK Plast', mr:'सँड फिल्टर', en:'Sand Filter', sku:'RDK-SF',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[
+        {mr:'प्रकार',en:'Type',v:'Sand'},
+        {mr:'इनलेट',en:'Inlet / Outlet',v:'2 inch'},
+        {mr:'प्रवाह',en:'Flow rate',v:'25 m³/hr'}
+      ],
+      variants:[
+        {id:'size', mr:'आकार निवडा', en:'Select Size', opts:[{l:'2 inch',price:8400},{l:'2½ inch',price:11200},{l:'3 inch',price:14900}], def:0}
+      ],
+      desc:{mr:'ठिबक संचासाठी सँड फिल्टर — विहीर व नदीच्या पाण्यातील गाळ अडवतो.',
+            en:'Sand filter for drip sets — stops silt from well and canal water.'},
+      features:[
+        {mr:'ठिबक बंद पडत नाही',en:'Keeps drippers from clogging'},
+        {mr:'सोपी साफसफाई',en:'Easy backwash'},
+        {mr:'मजबूत बॉडी',en:'Heavy-duty body'}
+      ],
+      app:{mr:'विहीर, नदी किंवा तलावाचे पाणी वापरणाऱ्या ठिबक संचासाठी.',en:'For drip sets running on well, river or pond water.'}
+    },
+    {
+      id:'AGR-SPRY-001', cat:'agriculture', sub:'sprayers', icon:'sprayer',
+      brand:'Superjet', mr:'हात फवारणी पंप', en:'Manual Sprayer', sku:'SJ-KN-16',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[
+        {mr:'टाकी',en:'Tank capacity',v:'16 L'},
+        {mr:'प्रकार',en:'Pump type',v:'Manual (knapsack)'},
+        {mr:'नोझल',en:'Nozzles',v:'4'}
+      ],
+      variants:[
+        {id:'cap', mr:'क्षमता निवडा', en:'Select Capacity', opts:[{l:'12 L',price:1250},{l:'16 L',price:1480}], def:1}
+      ],
+      desc:{mr:'खांद्यावरचा हात फवारणी पंप, ४ नोझलसह.',en:'Knapsack hand sprayer supplied with four nozzles.'},
+      features:[
+        {mr:'मजबूत पट्टे',en:'Padded shoulder straps'},
+        {mr:'पितळी नोझल',en:'Brass nozzle'},
+        {mr:'स्पेअर्स उपलब्ध',en:'Spares available'}
+      ],
+      app:{mr:'फळबाग व भाजीपाला फवारणीसाठी.',en:'For orchard and vegetable spraying.'}
+    },
+    {
+      id:'CON-CEM-001', cat:'construction', sub:'cement', icon:'bag',
+      brand:'Ultratech', mr:'सिमेंट OPC 53', en:'Cement OPC 53', sku:'UTC-OPC53',
+      stock:true, unit:{mr:'बॅग',en:'bag'},
+      specs:[
+        {mr:'ग्रेड',en:'Grade',v:'OPC 53'},
+        {mr:'बॅग वजन',en:'Bag weight',v:'50 kg'},
+        {mr:'ब्रँड',en:'Brand',v:'Ultratech'}
+      ],
+      variants:[
+        {id:'grade', mr:'ग्रेड निवडा', en:'Select Grade', opts:[{l:'OPC 43',price:385},{l:'OPC 53',price:405},{l:'PPC',price:370}], def:1},
+        {id:'qty',   mr:'नग निवडा',   en:'Select Quantity', opts:[{l:'1 बॅग / 1 bag',qty:1},{l:'10',qty:10},{l:'50',qty:50},{l:'100',qty:100}], def:0}
+      ],
+      desc:{mr:'स्लॅब, कॉलम व RCC कामासाठी OPC 53 ग्रेड सिमेंट.',en:'OPC 53 grade cement for slabs, columns and RCC work.'},
+      features:[
+        {mr:'सीलबंद बॅग',en:'Sealed bags'},
+        {mr:'ताजा स्टॉक',en:'Fresh stock'},
+        {mr:'१० किमी परिसरात मोफत डिलिव्हरी',en:'Free delivery within 10 km'}
+      ],
+      app:{mr:'RCC स्लॅब, कॉलम, बीम.',en:'RCC slabs, columns and beams.'}
+    },
+    {
+      id:'CON-STL-001', cat:'construction', sub:'steel', icon:'bar',
+      brand:'Polad Steel', mr:'TMT बार Fe 500', en:'TMT Bar Fe 500', sku:'PLD-TMT',
+      stock:true, unit:{mr:'किलो',en:'kg'},
+      specs:[
+        {mr:'ग्रेड',en:'Grade',v:'Fe 500'},
+        {mr:'लांबी',en:'Length',v:'12 m'},
+        {mr:'मार्किंग',en:'Marking',v:'ISI'}
+      ],
+      variants:[
+        {id:'dia', mr:'व्यास निवडा', en:'Select Diameter', opts:[{l:'8 mm',price:64},{l:'10 mm',price:63},{l:'12 mm',price:62},{l:'16 mm',price:62},{l:'20 mm',price:62}], def:0}
+      ],
+      desc:{mr:'बांधकामासाठी Fe 500 ग्रेड TMT बार.',en:'Fe 500 grade TMT reinforcement bar.'},
+      features:[
+        {mr:'ISI मार्क',en:'ISI marked'},
+        {mr:'चांगली बेंडिंग क्षमता',en:'Good bendability'},
+        {mr:'गंजरोधक रिब',en:'Corrosion-resistant ribs'}
+      ],
+      app:{mr:'स्लॅब, कॉलम, फूटिंग.',en:'Slabs, columns and footings.'}
+    },
+    {
+      id:'CON-ELE-001', cat:'construction', sub:'electricals', icon:'plug',
+      brand:'TATA Wireon', mr:'तांब्याची वायर', en:'Copper Wire', sku:'TW-FR-90',
+      stock:true, unit:{mr:'रोल',en:'roll'},
+      specs:[
+        {mr:'मटेरियल',en:'Material',v:'Electrolytic copper'},
+        {mr:'इन्सुलेशन',en:'Insulation',v:'FR PVC'},
+        {mr:'रोल',en:'Roll length',v:'90 m'}
+      ],
+      variants:[
+        {id:'sqmm', mr:'साईज निवडा', en:'Select Size', opts:[{l:'1.0 sq mm',price:1150},{l:'1.5 sq mm',price:1680},{l:'2.5 sq mm',price:2740},{l:'4.0 sq mm',price:4200}], def:1}
+      ],
+      desc:{mr:'घर व पंप वायरिंगसाठी FR तांब्याची वायर, ९० मीटर रोल.',
+            en:'FR copper wire for house and pump wiring, 90 m roll.'},
+      features:[
+        {mr:'आग-प्रतिरोधक इन्सुलेशन',en:'Flame-retardant insulation'},
+        {mr:'ISI मार्क',en:'ISI marked'},
+        {mr:'९० मीटर पूर्ण रोल',en:'Full 90 m roll'}
+      ],
+      app:{mr:'घरगुती वायरिंग व पंप कनेक्शन.',en:'House wiring and pump connections.'}
+    },
+    {
+      id:'CON-ELE-002', cat:'construction', sub:'electricals', icon:'plug',
+      brand:'Lisha', mr:'मॉड्युलर स्विच', en:'Modular Switch', sku:'LSH-SW-6A',
+      stock:false, unit:{mr:'नग',en:'piece'},
+      specs:[
+        {mr:'रेटिंग',en:'Rating',v:'6 A'},
+        {mr:'प्रकार',en:'Type',v:'Modular, 1 way'}
+      ],
+      variants:[
+        {id:'rating', mr:'रेटिंग निवडा', en:'Select Rating', opts:[{l:'6 A',price:75},{l:'16 A',price:140}], def:0}
+      ],
+      desc:{mr:'मॉड्युलर प्लेटसाठी १ वे स्विच.',en:'One-way switch for modular plates.'},
+      features:[
+        {mr:'सहज बसवता येतो',en:'Easy to fit'},
+        {mr:'वॉरंटीसह',en:'Backed by warranty'}
+      ],
+      app:{mr:'घर व दुकान वायरिंग.',en:'Home and shop wiring.'}
+    },
+
+    /* ---------- Agriculture: pumps ---------- */
+    {
+      id:'AGR-PUMP-002', cat:'agriculture', sub:'pumps', icon:'pump',
+      brand:'KBR Pumps', mr:'ओपनवेल सबमर्सिबल पंप', en:'Openwell Submersible Pump', sku:'KBR-OW',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'फेज',en:'Phase',v:'Single / Three'},{mr:'हेड',en:'Head',v:'15–40 m'},
+             {mr:'डिस्चार्ज',en:'Discharge',v:'300–900 LPM'},{mr:'आउटलेट',en:'Outlet',v:'2 inch'}],
+      variants:[{id:'hp',mr:'HP निवडा',en:'Select HP',opts:[{l:'1 HP',price:8900},{l:'1.5 HP',price:10800},{l:'2 HP',price:13200},{l:'3 HP',price:17500}],def:1}],
+      desc:{mr:'विहिरीत पाण्यात बुडवून बसवायचा पंप. जास्त पाणी, कमी हेड.',
+            en:'Sits submerged in an open well — high discharge at low head.'},
+      features:[{mr:'जास्त डिस्चार्ज',en:'High discharge'},{mr:'तांब्याची वायंडिंग',en:'Copper winding'},{mr:'दुरुस्ती आमच्याकडे',en:'Serviced at our counter'}],
+      app:{mr:'विहीर व शेततळ्यासाठी.',en:'Open wells and farm ponds.'}
+    },
+    {
+      id:'AGR-PUMP-003', cat:'agriculture', sub:'pumps', icon:'pump',
+      brand:'KSB', mr:'मोनोब्लॉक पंप', en:'Monoblock Pump', sku:'KSB-MB',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'फेज',en:'Phase',v:'Single / Three'},{mr:'हेड',en:'Head',v:'20–55 m'},
+             {mr:'इनलेट/आउटलेट',en:'Inlet / Outlet',v:'2 × 2 inch'}],
+      variants:[{id:'hp',mr:'HP निवडा',en:'Select HP',opts:[{l:'1 HP',price:6400},{l:'2 HP',price:9200},{l:'3 HP',price:12800},{l:'5 HP',price:19500}],def:1}],
+      desc:{mr:'जमिनीवर बसवायचा मोनोब्लॉक पंप — सिंचन व पाणीपुरवठ्यासाठी.',
+            en:'Surface-mounted monoblock pump for irrigation and water supply.'},
+      features:[{mr:'बसवायला सोपे',en:'Simple to install'},{mr:'कमी देखभाल',en:'Low maintenance'},{mr:'स्पेअर्स उपलब्ध',en:'Spares in stock'}],
+      app:{mr:'विहीर, टाकी व शेत सिंचन.',en:'Wells, tanks and field irrigation.'}
+    },
+    {
+      id:'AGR-PUMP-004', cat:'agriculture', sub:'pumps', icon:'pump',
+      brand:'KBR Pumps', mr:'तिल्लू पंप', en:'Tillu Pump', sku:'KBR-TL',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'फेज',en:'Phase',v:'Single'},{mr:'हेड',en:'Head',v:'8–18 m'},{mr:'आउटलेट',en:'Outlet',v:'1 inch'}],
+      variants:[{id:'hp',mr:'HP निवडा',en:'Select HP',opts:[{l:'0.5 HP',price:2650},{l:'1 HP',price:3450}],def:0}],
+      desc:{mr:'छोटा पंप — टाकी भरणे, बागेला पाणी, घरगुती वापर.',
+            en:'Small pump for filling tanks, watering a kitchen garden, household use.'},
+      features:[{mr:'हलका, सहज हलवता येतो',en:'Light and portable'},{mr:'कमी वीज',en:'Low power draw'},{mr:'स्वस्त देखभाल',en:'Cheap to maintain'}],
+      app:{mr:'घरगुती व छोट्या बागेसाठी.',en:'Household and small garden use.'}
+    },
+
+    /* ---------- Agriculture: pipes ---------- */
+    {
+      id:'AGR-PIPE-002', cat:'agriculture', sub:'pipes', icon:'pipe',
+      brand:'Swastik Pipes', mr:'HDPE पाईप', en:'HDPE Pipe', sku:'SW-HDPE',
+      stock:true, unit:{mr:'मीटर',en:'metre'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'HDPE PE-63'},{mr:'दाब',en:'Pressure',v:'4 kg/cm²'},{mr:'मार्किंग',en:'Marking',v:'ISI'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'20mm',price:22},{l:'25mm',price:33},{l:'32mm',price:52},{l:'40mm',price:78},{l:'63mm',price:185}],def:1},
+                {id:'length',mr:'लांबी निवडा',en:'Select Length',opts:[{l:'100 m',qty:100},{l:'200 m',qty:200},{l:'500 m',qty:500}],def:0}],
+      desc:{mr:'गुंडाळीत मिळणारा लवचिक HDPE पाईप — शेतात ओढायला सोपा.',
+            en:'Flexible HDPE pipe supplied in coils — easy to run across a field.'},
+      features:[{mr:'गंज लागत नाही',en:'Rust-free'},{mr:'कमी जोड लागतात',en:'Fewer joints needed'},{mr:'ISI मार्क',en:'ISI marked'}],
+      app:{mr:'ठिबक व तुषार संचाची मुख्य लाईन.',en:'Main line for drip and sprinkler sets.'}
+    },
+    {
+      id:'AGR-PIPE-003', cat:'agriculture', sub:'pipes', icon:'pipe',
+      brand:'Finolex', mr:'CPVC पाईप', en:'CPVC Pipe', sku:'FNX-CPVC',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'CPVC SDR 11'},{mr:'लांबी',en:'Length',v:'3 m'},{mr:'तापमान',en:'Temperature',v:'up to 93°C'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'½ inch',price:115},{l:'¾ inch',price:165},{l:'1 inch',price:245}],def:0},
+                {id:'qty',mr:'नग निवडा',en:'Select Quantity',opts:[{l:'1',qty:1},{l:'5',qty:5},{l:'10',qty:10}],def:0}],
+      desc:{mr:'गरम व थंड पाण्यासाठी CPVC पाईप.',en:'CPVC pipe for hot and cold water lines.'},
+      features:[{mr:'गरम पाणी सहन करते',en:'Handles hot water'},{mr:'गंज लागत नाही',en:'Corrosion-free'},{mr:'जोड मजबूत',en:'Strong solvent joints'}],
+      app:{mr:'घरातील पाणीपुरवठा व सोलर लाईन.',en:'Household plumbing and solar water lines.'}
+    },
+    {
+      id:'AGR-PIPE-004', cat:'agriculture', sub:'pipes', icon:'pipe',
+      brand:'Swastik Pipes', mr:'कॉलम पाईप', en:'Column Pipe', sku:'SW-COL',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'uPVC'},{mr:'लांबी',en:'Length',v:'3 m'},{mr:'जोड',en:'Joint',v:'Threaded'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'1¼ inch',price:310},{l:'1½ inch',price:390},{l:'2 inch',price:520}],def:1},
+                {id:'qty',mr:'नग निवडा',en:'Select Quantity',opts:[{l:'1',qty:1},{l:'10',qty:10},{l:'20',qty:20}],def:0}],
+      desc:{mr:'बोअरवेलमध्ये सबमर्सिबल पंप उतरवण्यासाठी कॉलम पाईप.',
+            en:'Column pipe for lowering a submersible pump into a borewell.'},
+      features:[{mr:'गंज लागत नाही',en:'Will not rust'},{mr:'GI पेक्षा हलका',en:'Lighter than GI'},{mr:'मजबूत थ्रेड',en:'Strong threads'}],
+      app:{mr:'बोअरवेल सबमर्सिबल पंपासाठी.',en:'For borewell submersible pumps.'}
+    },
+
+    /* ---------- Agriculture: micro irrigation ---------- */
+    {
+      id:'AGR-DRIP-002', cat:'agriculture', sub:'drip', icon:'drop',
+      brand:'RDK Plast', mr:'इनलाईन ड्रिपर पाईप', en:'Inline Dripper Pipe', sku:'RDK-IL',
+      stock:true, unit:{mr:'मीटर',en:'metre'},
+      specs:[{mr:'ड्रिपर अंतर',en:'Dripper spacing',v:'40 cm'},{mr:'प्रवाह',en:'Flow rate',v:'2 / 4 LPH'},{mr:'जाडी',en:'Wall thickness',v:'0.6 mm'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'16mm',price:4.20},{l:'20mm',price:6.40}],def:0},
+                {id:'length',mr:'लांबी निवडा',en:'Select Length',opts:[{l:'100 m',qty:100},{l:'200 m',qty:200},{l:'400 m',qty:400}],def:1}],
+      desc:{mr:'ड्रिपर आतच बसवलेला पाईप — वेगळे ड्रिपर बसवायची गरज नाही.',
+            en:'Drippers moulded inside the pipe — nothing to fit separately.'},
+      features:[{mr:'एकसमान पाणी',en:'Even water delivery'},{mr:'बसवायला जलद',en:'Fast to lay'},{mr:'गाळ कमी अडतो',en:'Resists clogging'}],
+      app:{mr:'ऊस, कांदा, भाजीपाला.',en:'Sugarcane, onion and vegetables.'}
+    },
+    {
+      id:'AGR-DRIP-003', cat:'agriculture', sub:'drip', icon:'drop',
+      brand:'Finolex Plasson', mr:'तुषार सिंचन संच', en:'Sprinkler Set', sku:'FP-SPR',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'प्रकार',en:'Type',v:'Impact sprinkler'},{mr:'त्रिज्या',en:'Spray radius',v:'10–14 m'},{mr:'दाब',en:'Pressure',v:'2–3 kg/cm²'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'20mm',price:340},{l:'25mm',price:420},{l:'32mm',price:560}],def:1},
+                {id:'qty',mr:'नग निवडा',en:'Select Quantity',opts:[{l:'1',qty:1},{l:'10',qty:10},{l:'25',qty:25}],def:0}],
+      desc:{mr:'तुषार सिंचनासाठी स्प्रिंकलर — पावसासारखे पाणी.',
+            en:'Impact sprinkler that waters the crop like rainfall.'},
+      features:[{mr:'सर्व दिशांना फिरतो',en:'Full-circle rotation'},{mr:'पितळी नोझल',en:'Brass nozzle'},{mr:'स्पेअर्स उपलब्ध',en:'Spares available'}],
+      app:{mr:'ज्वारी, गहू, कांदा व चारा पिके.',en:'Jowar, wheat, onion and fodder crops.'}
+    },
+    {
+      id:'AGR-DRIP-004', cat:'agriculture', sub:'drip', icon:'drop',
+      brand:'RDK Plast', mr:'रेन पाईप', en:'Rain Pipe', sku:'RDK-RP',
+      stock:true, unit:{mr:'मीटर',en:'metre'},
+      specs:[{mr:'छिद्र',en:'Perforation',v:'3-hole'},{mr:'दाब',en:'Pressure',v:'1–1.5 kg/cm²'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'40mm',price:9.50},{l:'50mm',price:12.80}],def:0},
+                {id:'length',mr:'लांबी निवडा',en:'Select Length',opts:[{l:'50 m',qty:50},{l:'100 m',qty:100},{l:'200 m',qty:200}],def:1}],
+      desc:{mr:'कमी दाबावर चालणारा रेन पाईप — भाजीपाला व चारा पिकांसाठी.',
+            en:'Low-pressure rain pipe for vegetables and fodder crops.'},
+      features:[{mr:'कमी दाबावर चालतो',en:'Runs on low pressure'},{mr:'गुंडाळायला सोपा',en:'Rolls up easily'},{mr:'स्वस्त पर्याय',en:'Economical option'}],
+      app:{mr:'भाजीपाला, मेथी, कोथिंबीर, चारा.',en:'Vegetables, leafy crops and fodder.'}
+    },
+
+    /* ---------- Agriculture: filters & valves ---------- */
+    {
+      id:'AGR-FILT-002', cat:'agriculture', sub:'filters', icon:'filter',
+      brand:'RDK Plast', mr:'स्क्रीन फिल्टर', en:'Screen Filter', sku:'RDK-SCR',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'प्रकार',en:'Type',v:'Screen'},{mr:'मेश',en:'Mesh',v:'120'},{mr:'प्रवाह',en:'Flow rate',v:'10–25 m³/hr'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'1 inch',price:620},{l:'1½ inch',price:890},{l:'2 inch',price:1350}],def:1}],
+      desc:{mr:'ठिबक लाईनवर बसवायचा जाळीचा फिल्टर.',en:'Mesh filter fitted on the drip line.'},
+      features:[{mr:'साफ करायला सोपा',en:'Easy to clean'},{mr:'ड्रिपर बंद पडत नाहीत',en:'Keeps drippers clear'},{mr:'मजबूत बॉडी',en:'Sturdy body'}],
+      app:{mr:'बोअरवेलच्या स्वच्छ पाण्यासाठी.',en:'For clean borewell water.'}
+    },
+    {
+      id:'AGR-FILT-003', cat:'agriculture', sub:'filters', icon:'filter',
+      brand:'RDK Plast', mr:'डिस्क फिल्टर', en:'Disc Filter', sku:'RDK-DSC',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'प्रकार',en:'Type',v:'Disc'},{mr:'मेश',en:'Mesh',v:'130'},{mr:'प्रवाह',en:'Flow rate',v:'15–30 m³/hr'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'1½ inch',price:1450},{l:'2 inch',price:2100}],def:0}],
+      desc:{mr:'डिस्क रचनेचा फिल्टर — बारीक गाळ अडवतो.',en:'Stacked-disc filter that catches fine silt.'},
+      features:[{mr:'बारीक गाळ अडतो',en:'Traps fine particles'},{mr:'सुटी करून धुता येते',en:'Discs come apart for washing'},{mr:'दीर्घ आयुष्य',en:'Long service life'}],
+      app:{mr:'ठिबक संचाच्या सुरुवातीला.',en:'At the head of a drip set.'}
+    },
+    {
+      id:'AGR-FILT-004', cat:'agriculture', sub:'filters', icon:'filter',
+      mr:'फूट व्हॉल्व्ह', en:'Foot Valve', sku:'FV-BR',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'Brass'},{mr:'जाळी',en:'Strainer',v:'Built-in'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'1 inch',price:340},{l:'1½ inch',price:520},{l:'2 inch',price:760}],def:1}],
+      desc:{mr:'सक्शन पाईपच्या टोकाला बसवायचा व्हॉल्व्ह — पाणी परत जात नाही.',
+            en:'Fits at the end of the suction pipe so water cannot run back.'},
+      features:[{mr:'पितळी बांधणी',en:'Brass build'},{mr:'जाळी बसवलेली',en:'Strainer built in'},{mr:'पंप प्राईम राहतो',en:'Keeps the pump primed'}],
+      app:{mr:'मोनोब्लॉक व ओपनवेल पंपासाठी.',en:'For monoblock and openwell pumps.'}
+    },
+
+    /* ---------- Agriculture: fittings & spares ---------- */
+    {
+      id:'AGR-FIT-001', cat:'agriculture', sub:'fittings', icon:'wrench',
+      mr:'ग्रोमेट व टेक-ऑफ सेट', en:'Grommet & Take-off Set', sku:'FIT-TO',
+      stock:true, unit:{mr:'सेट',en:'set'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'PP'},{mr:'पॅक',en:'Pack',v:'Grommet + take-off'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'16mm',price:4.50},{l:'20mm',price:6.00}],def:0},
+                {id:'qty',mr:'नग निवडा',en:'Select Quantity',opts:[{l:'25',qty:25},{l:'50',qty:50},{l:'100',qty:100}],def:1}],
+      desc:{mr:'मुख्य पाईपमधून लॅटरल काढण्यासाठी टेक-ऑफ व रबरी ग्रोमेट.',
+            en:'Take-off and rubber grommet for branching a lateral off the main line.'},
+      features:[{mr:'गळती होत नाही',en:'Leak-free seal'},{mr:'बसवायला सोपे',en:'Quick to fit'},{mr:'टिकाऊ PP',en:'Durable PP'}],
+      app:{mr:'ठिबक व रेन पाईप जोडणीसाठी.',en:'Drip and rain-pipe connections.'}
+    },
+    {
+      id:'AGR-FIT-002', cat:'agriculture', sub:'fittings', icon:'wrench',
+      mr:'लॅटरल जॉइनर', en:'Lateral Joiner', sku:'FIT-JN',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'PP'},{mr:'प्रकार',en:'Type',v:'Straight coupler'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'16mm',price:3.20},{l:'20mm',price:4.40}],def:0},
+                {id:'qty',mr:'नग निवडा',en:'Select Quantity',opts:[{l:'25',qty:25},{l:'50',qty:50},{l:'100',qty:100}],def:1}],
+      desc:{mr:'तुटलेली किंवा संपलेली लॅटरल जोडण्यासाठी जॉइनर.',
+            en:'Joins a cut or finished lateral back together.'},
+      features:[{mr:'घट्ट पकड',en:'Firm grip'},{mr:'पुन्हा वापरता येते',en:'Reusable'},{mr:'स्वस्त',en:'Inexpensive'}],
+      app:{mr:'ठिबक दुरुस्तीसाठी.',en:'Drip line repairs.'}
+    },
+    {
+      id:'AGR-FIT-003', cat:'agriculture', sub:'fittings', icon:'wrench',
+      mr:'एंड कॅप', en:'End Cap', sku:'FIT-EC',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'PP'},{mr:'प्रकार',en:'Type',v:'End plug'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'16mm',price:2.10},{l:'20mm',price:2.80}],def:0},
+                {id:'qty',mr:'नग निवडा',en:'Select Quantity',opts:[{l:'25',qty:25},{l:'50',qty:50},{l:'100',qty:100}],def:1}],
+      desc:{mr:'लॅटरलचे टोक बंद करण्यासाठी कॅप — धुण्यासाठी उघडता येते.',
+            en:'Closes the end of a lateral and opens again for flushing.'},
+      features:[{mr:'उघडून धुता येते',en:'Opens for flushing'},{mr:'गळती नाही',en:'No leaks'},{mr:'टिकाऊ',en:'Long lasting'}],
+      app:{mr:'प्रत्येक ठिबक लॅटरलच्या टोकाला.',en:'At the end of every drip lateral.'}
+    },
+    {
+      id:'AGR-FIT-004', cat:'agriculture', sub:'fittings', icon:'wrench',
+      mr:'बॉल व्हॉल्व्ह', en:'Ball Valve', sku:'FIT-BV',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'PVC'},{mr:'प्रकार',en:'Type',v:'Quarter-turn'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'1 inch',price:185},{l:'1½ inch',price:290},{l:'2 inch',price:430}],def:1}],
+      desc:{mr:'लाईन चालू-बंद करण्यासाठी बॉल व्हॉल्व्ह.',en:'Quarter-turn valve to open and shut a line.'},
+      features:[{mr:'पाव फेऱ्यात बंद',en:'Shuts in a quarter turn'},{mr:'गंज लागत नाही',en:'Rust-free'},{mr:'सहज बसते',en:'Easy to fit'}],
+      app:{mr:'ठिबक विभाग वेगळे करण्यासाठी.',en:'Isolating drip zones.'}
+    },
+
+    /* ---------- Agriculture: sprayers ---------- */
+    {
+      id:'AGR-SPRY-002', cat:'agriculture', sub:'sprayers', icon:'sprayer',
+      brand:'Superjet', mr:'हात कॉम्प्रेशन फवारणी पंप', en:'Hand Compression Sprayer', sku:'SJ-HC',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'प्रकार',en:'Type',v:'Manual compression'},{mr:'नोझल',en:'Nozzle',v:'Adjustable brass'}],
+      variants:[{id:'cap',mr:'क्षमता निवडा',en:'Select Capacity',opts:[{l:'5 L',price:620},{l:'8 L',price:780}],def:0}],
+      desc:{mr:'हातात धरून वापरायचा छोटा फवारणी पंप.',en:'Small hand-carried compression sprayer.'},
+      features:[{mr:'हलका',en:'Light to carry'},{mr:'पितळी नोझल',en:'Brass nozzle'},{mr:'स्पेअर्स उपलब्ध',en:'Spares available'}],
+      app:{mr:'रोपवाटिका व छोट्या क्षेत्रासाठी.',en:'Nurseries and small plots.'}
+    },
+    {
+      id:'AGR-SPRY-003', cat:'agriculture', sub:'sprayers', icon:'sprayer',
+      brand:'Superjet', mr:'नोझल सेट', en:'Nozzle Set', sku:'SJ-NZ',
+      stock:true, unit:{mr:'सेट',en:'set'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'Brass'},{mr:'बसते',en:'Fits',v:'Knapsack sprayers'}],
+      variants:[{id:'type',mr:'प्रकार निवडा',en:'Select Type',opts:[{l:'4 नोझल / 4-nozzle',price:180},{l:'6 नोझल / 6-nozzle',price:260}],def:0}],
+      desc:{mr:'फवारणी पंपासाठी सुटा नोझल सेट.',en:'Replacement nozzle set for knapsack sprayers.'},
+      features:[{mr:'पितळी बांधणी',en:'Brass build'},{mr:'सर्व स्टँडर्ड पंपाला बसते',en:'Fits standard sprayers'},{mr:'सहज बदलता येते',en:'Swaps out easily'}],
+      app:{mr:'जुन्या फवारणी पंपाच्या दुरुस्तीसाठी.',en:'Servicing an existing sprayer.'}
+    },
+
+    /* ---------- Agriculture: water tanks ---------- */
+    {
+      id:'AGR-TANK-001', cat:'agriculture', sub:'tanks', icon:'tank',
+      mr:'पाण्याची टाकी', en:'Water Storage Tank', sku:'TNK-WS',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'Triple-layer HDPE'},{mr:'थर',en:'Layers',v:'3'},{mr:'झाकण',en:'Lid',v:'Screw-on'}],
+      variants:[{id:'cap',mr:'क्षमता निवडा',en:'Select Capacity',opts:[{l:'500 L',price:3200},{l:'1000 L',price:5900},{l:'2000 L',price:11400},{l:'5000 L',price:27500}],def:1}],
+      desc:{mr:'तीन थरांची पाण्याची टाकी — उन्हात शेवाळ धरत नाही.',
+            en:'Triple-layer water tank; the black inner layer keeps algae down.'},
+      features:[{mr:'UV स्थिर',en:'UV stabilised'},{mr:'आतील काळा थर',en:'Black inner layer'},{mr:'अन्न-सुरक्षित प्लास्टिक',en:'Food-grade plastic'}],
+      app:{mr:'घर, गोठा व शेतासाठी पाणी साठवण.',en:'Water storage for home, cattle shed and field.'}
+    },
+    {
+      id:'AGR-TANK-002', cat:'agriculture', sub:'tanks', icon:'tank',
+      mr:'लॉफ्ट टाकी', en:'Loft Tank', sku:'TNK-LF',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'HDPE'},{mr:'आकार',en:'Shape',v:'Rectangular'}],
+      variants:[{id:'cap',mr:'क्षमता निवडा',en:'Select Capacity',opts:[{l:'200 L',price:1450},{l:'300 L',price:2050}],def:0}],
+      desc:{mr:'माळ्यावर बसणारी आडवी टाकी — कमी उंचीच्या जागेसाठी.',
+            en:'Flat rectangular tank that slides into a loft or low space.'},
+      features:[{mr:'कमी उंची',en:'Low profile'},{mr:'सहज बसते',en:'Fits tight spaces'},{mr:'झाकण घट्ट',en:'Tight-fitting lid'}],
+      app:{mr:'घरातील माळा व बाथरूम पुरवठा.',en:'Household loft and bathroom supply.'}
+    },
+    {
+      id:'AGR-TANK-003', cat:'agriculture', sub:'tanks', icon:'tank',
+      mr:'टाकी फिटिंग सेट', en:'Tank Fitting Set', sku:'TNK-FIT',
+      stock:true, unit:{mr:'सेट',en:'set'},
+      specs:[{mr:'पॅक',en:'Pack',v:'Nipple + washers + nut'},{mr:'मटेरियल',en:'Material',v:'PP / rubber'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'1 inch',price:165},{l:'1½ inch',price:245}],def:0}],
+      desc:{mr:'टाकीला पाईप जोडण्यासाठी निपल, वॉशर व नट.',
+            en:'Nipple, washers and nut for connecting a pipe to a tank.'},
+      features:[{mr:'गळती थांबते',en:'Seals against leaks'},{mr:'सर्व टाक्यांना बसते',en:'Fits standard tanks'},{mr:'सुटे भाग मिळतात',en:'Parts sold separately too'}],
+      app:{mr:'टाकी बसवताना व दुरुस्तीसाठी.',en:'Tank installation and repair.'}
+    },
+
+    /* ---------- Agriculture: tools & hardware ---------- */
+    {
+      id:'AGR-TOOL-001', cat:'agriculture', sub:'tools', icon:'tool',
+      mr:'फावडे', en:'Spade', sku:'TL-SP',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'पाते',en:'Blade',v:'Carbon steel'},{mr:'दांडा',en:'Handle',v:'Wooden'}],
+      variants:[{id:'type',mr:'प्रकार निवडा',en:'Select Type',opts:[{l:'साधे / Standard',price:320},{l:'मजबूत / Heavy duty',price:450}],def:0}],
+      desc:{mr:'माती व सिमेंट कामासाठी फावडे.',en:'Spade for soil work and mixing mortar.'},
+      features:[{mr:'मजबूत पाते',en:'Hardened blade'},{mr:'लाकडी दांडा',en:'Wooden handle'},{mr:'दांडा वेगळा मिळतो',en:'Spare handles stocked'}],
+      app:{mr:'शेत व बांधकाम दोन्हीसाठी.',en:'Field work and building sites alike.'}
+    },
+    {
+      id:'AGR-TOOL-002', cat:'agriculture', sub:'tools', icon:'tool',
+      mr:'खुरपे', en:'Weeding Hoe', sku:'TL-KH',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'पाते',en:'Blade',v:'Forged steel'},{mr:'दांडा',en:'Handle',v:'Wooden'}],
+      variants:[{id:'type',mr:'आकार निवडा',en:'Select Size',opts:[{l:'छोटे / Small',price:95},{l:'मोठे / Large',price:140}],def:0}],
+      desc:{mr:'तण काढण्यासाठी खुरपे.',en:'Hand hoe for weeding between rows.'},
+      features:[{mr:'धार टिकते',en:'Holds its edge'},{mr:'हलके',en:'Light in hand'},{mr:'मजबूत जोड',en:'Solid joint'}],
+      app:{mr:'भाजीपाला व फळबागेतील तण काढणी.',en:'Weeding vegetable beds and orchards.'}
+    },
+    {
+      id:'AGR-TOOL-003', cat:'agriculture', sub:'tools', icon:'tool',
+      mr:'छाटणी कात्री', en:'Pruning Secateur', sku:'TL-SEC',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'पाते',en:'Blade',v:'Carbon steel'},{mr:'लॉक',en:'Lock',v:'Safety catch'}],
+      variants:[{id:'type',mr:'आकार निवडा',en:'Select Size',opts:[{l:'8 inch',price:340},{l:'10 inch',price:480}],def:0}],
+      desc:{mr:'फळझाडे व वेलींच्या छाटणीसाठी कात्री.',en:'Secateur for pruning fruit trees and vines.'},
+      features:[{mr:'तीक्ष्ण पाते',en:'Sharp blade'},{mr:'स्प्रिंग परत उघडते',en:'Spring return'},{mr:'सुरक्षा लॉक',en:'Safety lock'}],
+      app:{mr:'द्राक्ष, डाळिंब छाटणीसाठी.',en:'Grape and pomegranate pruning.'}
+    },
+
+    /* ---------- Construction: cement ---------- */
+    {
+      id:'CON-CEM-002', cat:'construction', sub:'cement', icon:'bag',
+      brand:'Vicat', mr:'सिमेंट', en:'Cement', sku:'VIC-CEM',
+      stock:true, unit:{mr:'बॅग',en:'bag'},
+      specs:[{mr:'बॅग वजन',en:'Bag weight',v:'50 kg'},{mr:'ब्रँड',en:'Brand',v:'Vicat'}],
+      variants:[{id:'grade',mr:'ग्रेड निवडा',en:'Select Grade',opts:[{l:'PPC',price:365},{l:'OPC 43',price:380},{l:'OPC 53',price:398}],def:0},
+                {id:'qty',mr:'नग निवडा',en:'Select Quantity',opts:[{l:'1 बॅग / 1 bag',qty:1},{l:'10',qty:10},{l:'50',qty:50},{l:'100',qty:100}],def:0}],
+      desc:{mr:'बांधकाम, प्लास्टर व RCC कामासाठी सिमेंट.',en:'Cement for masonry, plaster and RCC work.'},
+      features:[{mr:'सीलबंद बॅग',en:'Sealed bags'},{mr:'ताजा स्टॉक',en:'Fresh stock'},{mr:'१० किमी परिसरात मोफत डिलिव्हरी',en:'Free delivery within 10 km'}],
+      app:{mr:'विटकाम, प्लास्टर, स्लॅब.',en:'Brickwork, plaster and slabs.'}
+    },
+    {
+      id:'CON-CEM-003', cat:'construction', sub:'cement', icon:'bag',
+      mr:'पांढरे सिमेंट', en:'White Cement', sku:'CEM-WT',
+      stock:true, unit:{mr:'नग',en:'pack'},
+      specs:[{mr:'प्रकार',en:'Type',v:'White cement'},{mr:'वापर',en:'Use',v:'Finishing'}],
+      variants:[{id:'weight',mr:'वजन निवडा',en:'Select Weight',opts:[{l:'1 kg',price:42},{l:'5 kg',price:195},{l:'25 kg',price:920}],def:1}],
+      desc:{mr:'फिनिशिंग व फरशीच्या सांध्यांसाठी पांढरे सिमेंट.',
+            en:'White cement for finishing work and tile joints.'},
+      features:[{mr:'स्वच्छ पांढरा रंग',en:'Clean white finish'},{mr:'बारीक दळण',en:'Fine grind'},{mr:'छोट्या पॅकमध्येही',en:'Small packs available'}],
+      app:{mr:'फरशी सांधे, भिंत फिनिशिंग.',en:'Tile joints and wall finishing.'}
+    },
+
+    /* ---------- Construction: steel & wire ---------- */
+    {
+      id:'CON-STL-002', cat:'construction', sub:'steel', icon:'bar',
+      brand:'TATA Shakti', mr:'TMT बार Fe 550', en:'TMT Bar Fe 550', sku:'TS-TMT',
+      stock:true, unit:{mr:'किलो',en:'kg'},
+      specs:[{mr:'ग्रेड',en:'Grade',v:'Fe 550'},{mr:'लांबी',en:'Length',v:'12 m'},{mr:'मार्किंग',en:'Marking',v:'ISI'}],
+      variants:[{id:'dia',mr:'व्यास निवडा',en:'Select Diameter',opts:[{l:'8 mm',price:68},{l:'10 mm',price:67},{l:'12 mm',price:66},{l:'16 mm',price:66},{l:'20 mm',price:66}],def:1}],
+      desc:{mr:'जास्त ताकदीचा Fe 550 ग्रेड TMT बार.',en:'Higher-strength Fe 550 grade TMT bar.'},
+      features:[{mr:'ISI मार्क',en:'ISI marked'},{mr:'भूकंप-प्रतिरोधक रचना',en:'Earthquake-resistant design'},{mr:'एकसमान रिब',en:'Uniform ribs'}],
+      app:{mr:'स्लॅब, कॉलम, बीम.',en:'Slabs, columns and beams.'}
+    },
+    {
+      id:'CON-STL-003', cat:'construction', sub:'steel', icon:'bar',
+      brand:'TATA Wireon', mr:'बाइंडिंग वायर', en:'Binding Wire', sku:'TW-BW',
+      stock:true, unit:{mr:'किलो',en:'kg'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'Annealed mild steel'},{mr:'वापर',en:'Use',v:'Rebar tying'}],
+      variants:[{id:'gauge',mr:'गेज निवडा',en:'Select Gauge',opts:[{l:'18 गेज / 18 gauge',price:82},{l:'20 गेज / 20 gauge',price:85}],def:0},
+                {id:'qty',mr:'वजन निवडा',en:'Select Weight',opts:[{l:'1 kg',qty:1},{l:'5 kg',qty:5},{l:'25 kg',qty:25},{l:'50 kg',qty:50}],def:2}],
+      desc:{mr:'सळ्या बांधण्यासाठी नरम बाइंडिंग वायर.',en:'Annealed wire for tying reinforcement bars.'},
+      features:[{mr:'सहज वळते',en:'Bends easily'},{mr:'तुटत नाही',en:'Does not snap'},{mr:'एकसमान जाडी',en:'Consistent gauge'}],
+      app:{mr:'स्लॅब व कॉलमच्या सळ्या बांधणी.',en:'Tying slab and column reinforcement.'}
+    },
+    {
+      id:'CON-STL-004', cat:'construction', sub:'steel', icon:'bar',
+      brand:'TATA Wireon', mr:'GI वायर', en:'GI Wire', sku:'TW-GI',
+      stock:true, unit:{mr:'किलो',en:'kg'},
+      specs:[{mr:'कोटिंग',en:'Coating',v:'Galvanised'},{mr:'वापर',en:'Use',v:'Fencing, support'}],
+      variants:[{id:'gauge',mr:'गेज निवडा',en:'Select Gauge',opts:[{l:'12 गेज / 12 gauge',price:95},{l:'14 गेज / 14 gauge',price:98}],def:0},
+                {id:'qty',mr:'वजन निवडा',en:'Select Weight',opts:[{l:'1 kg',qty:1},{l:'5 kg',qty:5},{l:'25 kg',qty:25}],def:2}],
+      desc:{mr:'गॅल्वनाइज्ड GI वायर — कुंपण व आधारासाठी.',
+            en:'Galvanised wire for fencing and support lines.'},
+      features:[{mr:'गंज लागत नाही',en:'Rust-resistant'},{mr:'उन्हा-पावसात टिकते',en:'Stands up to sun and rain'},{mr:'मजबूत',en:'Strong'}],
+      app:{mr:'शेत कुंपण, द्राक्ष बागेचा आधार.',en:'Field fencing and grape trellis support.'}
+    },
+
+    /* ---------- Construction: electricals ---------- */
+    {
+      id:'CON-ELE-003', cat:'construction', sub:'electricals', icon:'plug',
+      brand:'Lisha', mr:'मॉड्युलर सॉकेट', en:'Modular Socket', sku:'LSH-SK',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'प्रकार',en:'Type',v:'Modular, 3-pin'},{mr:'शटर',en:'Shutter',v:'Child-safe'}],
+      variants:[{id:'rating',mr:'रेटिंग निवडा',en:'Select Rating',opts:[{l:'6 A',price:110},{l:'16 A',price:195}],def:0}],
+      desc:{mr:'मॉड्युलर प्लेटसाठी ३-पिन सॉकेट.',en:'Three-pin socket for modular plates.'},
+      features:[{mr:'सुरक्षा शटर',en:'Safety shutter'},{mr:'सहज बसतो',en:'Easy to fit'},{mr:'वॉरंटीसह',en:'Backed by warranty'}],
+      app:{mr:'घर व दुकान वायरिंग.',en:'Home and shop wiring.'}
+    },
+    {
+      id:'CON-ELE-004', cat:'construction', sub:'electricals', icon:'plug',
+      brand:'Lisha', mr:'DOL स्टार्टर', en:'DOL Starter', sku:'LSH-DOL',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'प्रकार',en:'Type',v:'Direct-on-line'},{mr:'फेज',en:'Phase',v:'Single / Three'},{mr:'संरक्षण',en:'Protection',v:'Overload'}],
+      variants:[{id:'hp',mr:'HP निवडा',en:'Select HP',opts:[{l:'1 HP',price:1250},{l:'2 HP',price:1580},{l:'3 HP',price:2150},{l:'5 HP',price:3400}],def:1}],
+      desc:{mr:'पंप चालू-बंद करण्यासाठी DOL स्टार्टर, ओव्हरलोड संरक्षणासह.',
+            en:'DOL starter for switching a pump, with overload protection.'},
+      features:[{mr:'ओव्हरलोड संरक्षण',en:'Overload protection'},{mr:'मजबूत बॉक्स',en:'Sturdy enclosure'},{mr:'पंपासोबत जुळते',en:'Matched to pump rating'}],
+      app:{mr:'सबमर्सिबल व मोनोब्लॉक पंपासाठी.',en:'Submersible and monoblock pumps.'}
+    },
+
+    /* ---------- Construction: chemicals ---------- */
+    {
+      id:'CON-CHM-001', cat:'construction', sub:'chemicals', icon:'bottle',
+      mr:'वॉटरप्रूफिंग कंपाउंड', en:'Waterproofing Compound', sku:'CHM-WP',
+      stock:true, unit:{mr:'नग',en:'pack'},
+      specs:[{mr:'प्रकार',en:'Type',v:'Integral liquid'},{mr:'डोस',en:'Dosage',v:'200 ml per bag'}],
+      variants:[{id:'vol',mr:'आकार निवडा',en:'Select Size',opts:[{l:'1 L',price:165},{l:'5 L',price:720},{l:'20 L',price:2650}],def:1}],
+      desc:{mr:'सिमेंटमध्ये मिसळायचे वॉटरप्रूफिंग द्रव — गळती थांबवते.',
+            en:'Liquid waterproofing admixture mixed into the cement.'},
+      features:[{mr:'गळती थांबते',en:'Stops seepage'},{mr:'भेगा कमी पडतात',en:'Reduces cracking'},{mr:'सहज मिसळते',en:'Mixes in easily'}],
+      app:{mr:'स्लॅब, टेरेस, बाथरूम, टाकी.',en:'Slabs, terraces, bathrooms and tanks.'}
+    },
+    {
+      id:'CON-CHM-002', cat:'construction', sub:'chemicals', icon:'bottle',
+      mr:'टाइल ॲडहेसिव्ह', en:'Tile Adhesive', sku:'CHM-TA',
+      stock:true, unit:{mr:'बॅग',en:'bag'},
+      specs:[{mr:'प्रकार',en:'Type',v:'Cement-based'},{mr:'कव्हरेज',en:'Coverage',v:'~35 sq ft per bag'}],
+      variants:[{id:'weight',mr:'वजन निवडा',en:'Select Weight',opts:[{l:'20 kg',price:420},{l:'25 kg',price:495}],def:0}],
+      desc:{mr:'फरशी व टाइल बसवण्यासाठी ॲडहेसिव्ह.',en:'Adhesive for laying floor and wall tiles.'},
+      features:[{mr:'घट्ट पकड',en:'Strong bond'},{mr:'टाइल निघत नाही',en:'Tiles stay put'},{mr:'सहज लावता येते',en:'Easy to spread'}],
+      app:{mr:'फरशी, भिंत टाइल, बाथरूम.',en:'Floors, wall tiles and bathrooms.'}
+    },
+    {
+      id:'CON-CHM-003', cat:'construction', sub:'chemicals', icon:'bottle',
+      mr:'बाँडिंग एजंट', en:'Bonding Agent', sku:'CHM-BA',
+      stock:true, unit:{mr:'नग',en:'pack'},
+      specs:[{mr:'प्रकार',en:'Type',v:'SBR latex'},{mr:'वापर',en:'Use',v:'Old-to-new concrete'}],
+      variants:[{id:'vol',mr:'आकार निवडा',en:'Select Size',opts:[{l:'1 L',price:190},{l:'5 L',price:850}],def:0}],
+      desc:{mr:'जुन्या व नव्या काँक्रीटमध्ये पकड निर्माण करणारा बाँडिंग एजंट.',
+            en:'Bonding agent that keys new concrete onto old.'},
+      features:[{mr:'जुन्या-नव्यात पकड',en:'Bonds old to new'},{mr:'प्लास्टर निघत नाही',en:'Stops plaster peeling'},{mr:'पाण्यात मिसळते',en:'Water-mixable'}],
+      app:{mr:'दुरुस्ती, प्लास्टर, रिपेअर काम.',en:'Repairs, plastering and patch work.'}
+    },
+
+    /* ---------- Construction: plumbing & sanitary ---------- */
+    {
+      id:'CON-PLB-001', cat:'construction', sub:'plumbing', icon:'tap',
+      mr:'CPVC फिटिंग', en:'CPVC Fittings', sku:'PLB-CPVC',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'CPVC'},{mr:'प्रकार',en:'Types',v:'Elbow, tee, coupler'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'½ inch',price:28},{l:'¾ inch',price:42},{l:'1 inch',price:75}],def:0},
+                {id:'qty',mr:'नग निवडा',en:'Select Quantity',opts:[{l:'1',qty:1},{l:'10',qty:10},{l:'25',qty:25}],def:0}],
+      desc:{mr:'CPVC लाईनसाठी कोपरा, टी व कपलर.',en:'Elbows, tees and couplers for CPVC lines.'},
+      features:[{mr:'गरम पाणी सहन करते',en:'Handles hot water'},{mr:'जोड मजबूत',en:'Strong solvent joints'},{mr:'सर्व साईज उपलब्ध',en:'All sizes stocked'}],
+      app:{mr:'घरातील पाणीपुरवठा लाईन.',en:'Household water supply lines.'}
+    },
+    {
+      id:'CON-PLB-002', cat:'construction', sub:'plumbing', icon:'tap',
+      mr:'बिब कॉक', en:'Bib Cock', sku:'PLB-BC',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'Brass'},{mr:'आकार',en:'Size',v:'½ inch'}],
+      variants:[{id:'type',mr:'प्रकार निवडा',en:'Select Finish',opts:[{l:'पितळी / Brass',price:380},{l:'CP फिनिश / CP finish',price:520}],def:0}],
+      desc:{mr:'भिंतीवर बसवायचा नळ.',en:'Wall-mounted tap.'},
+      features:[{mr:'पितळी बांधणी',en:'Brass build'},{mr:'गळती होत नाही',en:'Drip-free washer'},{mr:'वॉशर बदलता येते',en:'Serviceable washer'}],
+      app:{mr:'बाथरूम, स्वयंपाकघर, गोठा.',en:'Bathrooms, kitchens and cattle sheds.'}
+    },
+    {
+      id:'CON-PLB-003', cat:'construction', sub:'plumbing', icon:'tap',
+      mr:'PVC बॉल व्हॉल्व्ह', en:'PVC Ball Valve', sku:'PLB-BV',
+      stock:true, unit:{mr:'नग',en:'piece'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'PVC'},{mr:'जोड',en:'Joint',v:'Solvent weld'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'½ inch',price:75},{l:'¾ inch',price:105},{l:'1 inch',price:165}],def:0}],
+      desc:{mr:'पाणीपुरवठा लाईन बंद करण्यासाठी PVC व्हॉल्व्ह.',
+            en:'PVC valve for shutting off a supply line.'},
+      features:[{mr:'गंज लागत नाही',en:'Rust-free'},{mr:'पाव फेऱ्यात बंद',en:'Quarter-turn shut-off'},{mr:'स्वस्त',en:'Economical'}],
+      app:{mr:'घरातील व टाकीच्या लाईनवर.',en:'Household and tank supply lines.'}
+    },
+
+    /* ---------- Construction: hardware ---------- */
+    {
+      id:'CON-HW-001', cat:'construction', sub:'hardware', icon:'hammer',
+      mr:'खिळे', en:'Nails', sku:'HW-NL',
+      stock:true, unit:{mr:'किलो',en:'kg'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'Mild steel'},{mr:'प्रकार',en:'Type',v:'Wire nails'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'1 inch',price:78},{l:'2 inch',price:74},{l:'3 inch',price:72}],def:1},
+                {id:'qty',mr:'वजन निवडा',en:'Select Weight',opts:[{l:'1 kg',qty:1},{l:'5 kg',qty:5},{l:'25 kg',qty:25}],def:0}],
+      desc:{mr:'सेंटरिंग व लाकूडकामासाठी खिळे.',en:'Wire nails for centring and carpentry.'},
+      features:[{mr:'वाकत नाहीत',en:'Resist bending'},{mr:'तीक्ष्ण टोक',en:'Sharp points'},{mr:'सर्व आकारात',en:'All sizes stocked'}],
+      app:{mr:'सेंटरिंग, फॉर्मवर्क, लाकूडकाम.',en:'Centring, formwork and carpentry.'}
+    },
+    {
+      id:'CON-HW-002', cat:'construction', sub:'hardware', icon:'hammer',
+      mr:'स्क्रू व वॉल प्लग सेट', en:'Screw & Wall Plug Set', sku:'HW-SC',
+      stock:true, unit:{mr:'सेट',en:'set'},
+      specs:[{mr:'पॅक',en:'Pack',v:'100 screws + 100 plugs'},{mr:'मटेरियल',en:'Material',v:'Steel / nylon'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'6 mm',price:145},{l:'8 mm',price:210}],def:0}],
+      desc:{mr:'भिंतीवर काहीही बसवण्यासाठी स्क्रू व प्लगचा सेट.',
+            en:'Screws with matching nylon wall plugs for fixing into masonry.'},
+      features:[{mr:'घट्ट पकड',en:'Firm hold'},{mr:'भिंतीत बसतो',en:'Grips in masonry'},{mr:'१०० चा पॅक',en:'Pack of 100'}],
+      app:{mr:'भिंतीवर फिटिंग, रॅक, बोर्ड बसवणी.',en:'Wall fittings, racks and boards.'}
+    },
+    {
+      id:'CON-HW-003', cat:'construction', sub:'hardware', icon:'hammer',
+      mr:'दरवाजा बिजागरी', en:'Door Hinges', sku:'HW-HG',
+      stock:true, unit:{mr:'जोडी',en:'pair'},
+      specs:[{mr:'मटेरियल',en:'Material',v:'Stainless steel'},{mr:'पॅक',en:'Pack',v:'Pair with screws'}],
+      variants:[{id:'size',mr:'आकार निवडा',en:'Select Size',opts:[{l:'4 inch',price:95},{l:'5 inch',price:130}],def:0}],
+      desc:{mr:'दरवाजा व खिडकीसाठी स्टेनलेस स्टील बिजागरी.',
+            en:'Stainless steel hinges for doors and windows.'},
+      features:[{mr:'गंज लागत नाही',en:'Rust-free'},{mr:'स्क्रू सोबत',en:'Screws included'},{mr:'सहज फिरते',en:'Smooth swing'}],
+      app:{mr:'दरवाजे, खिडक्या, कपाट.',en:'Doors, windows and cupboards.'}
+    }
+  ];
+
+  /* ===============================================================
+     CATALOG RENDERING
+     =============================================================== */
+  var esc = (function(){
+    var d = document.createElement('div');
+    return function(s){ d.textContent = s == null ? '' : s; return d.innerHTML; };
+  })();
+
+  var state = {agriculture:{sub:null,q:''}, construction:{sub:null,q:''}};
+
+  function money(n){
+    return '₹' + n.toLocaleString('en-IN', {minimumFractionDigits: n % 1 ? 2 : 0,
+                                            maximumFractionDigits: 2});
+  }
+  function both(o){ return '<span class="mr">'+esc(o.mr)+'</span><span class="en">'+esc(o.en)+'</span>'; }
+
+  /* Cheapest listed option, used as the "from" rate on grid cards. */
+  function baseRate(p){
+    var lo = null;
+    p.variants.forEach(function(g){
+      g.opts.forEach(function(o){ if(o.price != null && (lo === null || o.price < lo)) lo = o.price; });
+    });
+    return lo;
+  }
+
+  function renderCats(cat){
+    var host = document.querySelector('[data-cats="'+cat+'"]');
+    var sel = state[cat].sub;
+    host.innerHTML = CATS[cat].map(function(c){
+      var n = PRODUCTS.filter(function(p){ return p.sub === c.id; }).length;
+      return '<button type="button" class="cat'+(sel===c.id?' is-active':'')+'" data-cat="'+cat+'" data-sub="'+c.id+'" aria-pressed="'+(sel===c.id)+'">' +
+               icon(c.icon) +
+               '<span class="cat__name">'+esc(c.mr)+'</span>' +
+               '<span class="cat__en">'+esc(c.en)+'</span>' +
+               '<span class="cat__n">'+n+'</span>' +
+             '</button>';
+    }).join('');
+  }
+
+  function matches(p, cat){
+    var st = state[cat];
+    if(p.cat !== cat) return false;
+    if(st.sub && p.sub !== st.sub) return false;
+    if(st.q){
+      var hay = (p.mr+' '+p.en+' '+(p.brand||'')+' '+p.sku).toLowerCase();
+      if(hay.indexOf(st.q) === -1) return false;
+    }
+    return true;
+  }
+
+  var WA_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 016.9 12.4l-.3.5.9 3-3.1-.9-.5.3a8.1 8.1 0 11-3.9-15.3zm-3.7 4.3c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3s-1.2-.6-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4z"/></svg>';
+
+  function renderProducts(cat){
+    var host = document.querySelector('[data-products="'+cat+'"]');
+    var list = PRODUCTS.filter(function(p){ return matches(p, cat); });
+
+    if(!list.length){
+      host.innerHTML = '<p class="empty" style="grid-column:1/-1">' +
+        '<span class="mr">या विभागात अजून उत्पादने जोडलेली नाहीत. WhatsApp वर विचारा — स्टॉक दुकानात आहे.</span>' +
+        '<span class="en">No items listed here yet. Ask on WhatsApp — the stock is on our shelf.</span></p>';
+      return;
+    }
+
+    host.innerHTML = list.map(function(p){
+      var r = baseRate(p);
+      return '<article class="pcard">' +
+        '<button type="button" class="pcard__img" data-open="'+p.id+'" aria-label="'+esc(p.mr+' / '+p.en)+'">'+icon(p.icon)+'</button>' +
+        '<div class="pcard__body">' +
+          (p.brand ? '<span class="pcard__brand">'+esc(p.brand)+'</span>' : '') +
+          '<span class="pcard__name">'+esc(p.mr)+'</span>' +
+          '<span class="pcard__en">'+esc(p.en)+'</span>' +
+          (r != null ? '<span class="pcard__price">'+money(r)+' <span>/ '+both(p.unit)+'</span></span>' : '') +
+          '<span class="badge" style="margin-top:6px;align-self:flex-start">'+SHIELD+
+            '<span class="mr">अधिकृत</span><span class="en">Authorised</span></span>' +
+        '</div>' +
+        '<button type="button" class="pcard__cta" data-open="'+p.id+'">'+WA_ICON+
+          '<span class="mr">'+(p.stock?'WhatsApp वर विचारा':'उपलब्धता विचारा')+'</span>' +
+          '<span class="en">'+(p.stock?'Ask on WhatsApp':'Ask availability')+'</span>' +
+        '</button>' +
+      '</article>';
+    }).join('');
+  }
+
+  function renderCatalog(cat){ renderCats(cat); renderProducts(cat); }
+  renderCatalog('agriculture');
+  renderCatalog('construction');
+
+  /* Category select / deselect */
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-sub]');
+    if(!b) return;
+    var cat = b.getAttribute('data-cat'), sub = b.getAttribute('data-sub');
+    state[cat].sub = (state[cat].sub === sub) ? null : sub;
+    /* analytics hook: track('category_browse', {category: cat, sub_category: sub}); */
+    renderCatalog(cat);
+    document.querySelector('[data-products="'+cat+'"]')
+            .scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  /* Live search across both languages, brand and SKU */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-search]'), function(input){
+    input.addEventListener('input', function(){
+      var cat = input.getAttribute('data-search');
+      state[cat].q = input.value.trim().toLowerCase();
+      renderProducts(cat);
+    });
+  });
+
+  /* Doorways reveal their catalog section */
+  function openCatalog(cat){
+    var sec = document.getElementById(cat);
+    if(!sec) return;
+    sec.hidden = false;
+    sec.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  document.addEventListener('click', function(e){
+    var d = e.target.closest('[data-door]');
+    if(!d) return;
+    e.preventDefault();
+    var cat = d.getAttribute('data-door');
+    /* analytics hook: track('doorway_tap', {category: cat}); */
+    openCatalog(cat);
+    if(location.hash !== '#'+cat) history.pushState(null, '', '#'+cat);
+  });
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-catalog-close]');
+    if(!b) return;
+    b.closest('.catalog').hidden = true;
+    history.replaceState(null, '', location.pathname);
+    document.getElementById('doorways').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  /* Deep link / shared URL support */
+  if(location.hash === '#agriculture' || location.hash === '#construction'){
+    openCatalog(location.hash.slice(1));
+  }
+
+  /* ===============================================================
+     PRODUCT DETAIL SHEET
+     =============================================================== */
+  var sheet   = document.getElementById('sheet');
+  var panel   = document.getElementById('sheetPanel');
+  var content = document.getElementById('sheetContent');
+  var current = null, picked = {}, sheetPushed = false;
+
+  function byId(id){ return PRODUCTS.filter(function(p){ return p.id === id; })[0]; }
+
+  /* Unit rate comes from the selected option that carries a price;
+     every selected `qty` multiplies into the total. */
+  function reckon(p){
+    var rate = null, qty = 1, chosen = [];
+    p.variants.forEach(function(g){
+      var o = g.opts[picked[g.id]];
+      if(!o) return;
+      chosen.push({g:g, o:o});
+      if(o.price != null) rate = o.price;
+      if(o.qty != null) qty *= o.qty;
+    });
+    return {rate:rate, qty:qty, chosen:chosen, total: rate == null ? null : rate * qty};
+  }
+
+  function waProductMessage(p){
+    var lang = root.getAttribute('data-lang');
+    var r = reckon(p);
+    var lines = lang === 'mr'
+      ? ['नमस्कार, मला या उत्पादनाबद्दल माहिती हवी आहे:', '',
+         'उत्पादन: ' + p.mr + ' (' + p.en + ')']
+      : ['Hello, I need information about:', '',
+         'Product: ' + p.en];
+    /* Categories the PRD maps to no authorised brand ship without one. */
+    if(p.brand) lines.push((lang === 'mr' ? 'ब्रँड: ' : 'Brand: ') + p.brand);
+    lines.push((lang === 'mr' ? 'कोड: ' : 'Code: ') + p.sku);
+
+    /* "आकार निवडा" / "Select Size" read as instructions; the message wants the noun. */
+    r.chosen.forEach(function(c){
+      var label = lang === 'mr' ? c.g.mr.replace(' निवडा', '') : c.g.en.replace('Select ', '');
+      lines.push(label + ': ' + c.o.l);
+    });
+
+    if(r.rate != null){
+      var unit = lang === 'mr' ? p.unit.mr : p.unit.en;
+      var shown = money(r.rate) + '/' + unit + (r.qty > 1 ? ' (' + (lang === 'mr' ? 'एकूण ' : 'Total ') + money(r.total) + ')' : '');
+      lines.push((lang === 'mr' ? 'दाखवलेला दर: ' : 'Shown rate: ') + shown);
+    }
+    lines.push('', lang === 'mr' ? 'कृपया अंतिम दर कळवा.' : 'Please confirm the final rate.');
+    return lines.join('\n');
+  }
+
+  function priceHTML(p){
+    var r = reckon(p);
+    if(r.rate == null) return '';
+    return '<div class="price">' +
+      '<div class="price__unit">' + money(r.rate) + ' <small>/ ' + both(p.unit) + '</small></div>' +
+      (r.qty > 1
+        ? '<div class="price__total"><span class="mr">एकूण: </span><span class="en">Total: </span>' + money(r.total) + '</div>' +
+          '<div class="price__calc">' + r.qty + ' × ' + money(r.rate) + '</div>'
+        : '') +
+      '<p class="price__note">' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>' +
+        '<span><span class="mr">दर अंदाजे आहेत. अंतिम दर दुकानात उपलब्ध.</span>' +
+        '<span class="en">Prices are indicative. Final rates available at store.</span></span>' +
+      '</p></div>';
+  }
+
+  function relatedHTML(p){
+    var rel = PRODUCTS.filter(function(o){
+      return o.id !== p.id &&
+             (o.sub === p.sub || (p.brand && o.brand === p.brand) || o.cat === p.cat);
+    }).slice(0, 8);
+    if(!rel.length) return '';
+    return '<div class="block"><p class="block__label">' +
+        '<span class="mr">संबंधित उत्पादने</span><span class="en">Related products</span></p>' +
+      '<div class="related">' + rel.map(function(o){
+        var r = baseRate(o);
+        return '<button type="button" class="rel" data-open="' + o.id + '">' +
+                 '<span class="rel__img">' + icon(o.icon) + '</span>' +
+                 '<span class="rel__body">' +
+                   '<span class="rel__name mr">' + esc(o.mr) + '</span>' +
+                   '<span class="rel__name en">' + esc(o.en) + '</span>' +
+                   (r != null ? '<span class="rel__price">' + money(r) + '</span>' : '') +
+                 '</span></button>';
+      }).join('') + '</div></div>';
+  }
+
+  var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>';
+
+  function renderSheet(){
+    var p = current;
+    content.innerHTML =
+      '<div class="sheet__img">' + icon(p.icon) + '</div>' +
+      '<div class="sheet__body">' +
+        (p.brand ? '<p class="sheet__brand">' + esc(p.brand) + '</p>' : '') +
+        '<h3 class="sheet__name" id="sheetName"><span class="mr">' + esc(p.mr) + '</span><span class="en">' + esc(p.en) + '</span></h3>' +
+        '<p class="sheet__en"><span class="mr">' + esc(p.en) + '</span><span class="en">' + esc(p.mr) + '</span></p>' +
+        '<p class="sheet__sku"><span class="mr">कोड</span><span class="en">Code</span>: ' + esc(p.sku) + '</p>' +
+
+        '<div class="sheet__badges">' +
+          '<span class="badge">' + SHIELD + '<span class="mr">अधिकृत डीलर</span><span class="en">Authorised dealer</span></span>' +
+          (p.stock
+            ? '<span class="badge">' + CHECK + '<span class="mr">स्टॉकमध्ये</span><span class="en">In stock</span></span>'
+            : '<span class="badge badge--out"><span class="mr">स्टॉक नाही</span><span class="en">Out of stock</span></span>') +
+        '</div>' +
+
+        '<div class="block"><p class="block__label">' +
+          '<span class="mr">मुख्य माहिती</span><span class="en">Key specifications</span></p>' +
+          '<div class="specs">' + p.specs.map(function(s){
+            return '<div class="spec"><span class="spec__k">' + both(s) + '</span><span class="spec__v">' + esc(s.v) + '</span></div>';
+          }).join('') + '</div></div>' +
+
+        p.variants.map(function(g){
+          return '<div class="block"><p class="block__label">' + both(g) + '</p><div class="vrow">' +
+            g.opts.map(function(o, i){
+              return '<button type="button" class="vpill" data-vg="' + g.id + '" data-vi="' + i + '" aria-pressed="' + (picked[g.id] === i) + '">' + esc(o.l) + '</button>';
+            }).join('') + '</div></div>';
+        }).join('') +
+
+        priceHTML(p) +
+
+        '<div class="sheet__cta">' +
+          '<a class="btn btn--primary btn--block" id="sheetWa" href="#">' + WA_ICON +
+            '<span class="mr">' + (p.stock ? 'WhatsApp वर दर विचारा' : 'उपलब्धता विचारा') + '</span>' +
+            '<span class="en">' + (p.stock ? 'Ask rate on WhatsApp' : 'Ask availability') + '</span></a>' +
+          '<a class="btn btn--outline btn--block" href="tel:+919999999999" data-event="call_click">' +
+            '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2.2 2A16 16 0 013 5.2 2 2 0 015 3z"/></svg>' +
+            '<span class="mr">फोन करा</span><span class="en">Call us</span></a>' +
+        '</div>' +
+
+        relatedHTML(p) +
+
+        '<div class="block"><p class="block__label">' +
+          '<span class="mr">माहिती</span><span class="en">About this product</span></p>' +
+          '<p style="font-size:14px;line-height:1.55">' + both(p.desc) + '</p>' +
+          '<ul class="feat">' + p.features.map(function(f){
+            return '<li>' + CHECK + '<span>' + both(f) + '</span></li>';
+          }).join('') + '</ul>' +
+          '<p class="appnote"><strong><span class="mr">कुठे वापरावे: </span><span class="en">Where it suits: </span></strong>' + both(p.app) + '</p>' +
+        '</div>' +
+      '</div>';
+
+    document.getElementById('sheetWa').href = waLink(waProductMessage(p), 'product-' + p.id);
+  }
+
+  function openSheet(id){
+    var p = byId(id);
+    if(!p) return;
+    current = p;
+    picked = {};
+    p.variants.forEach(function(g){ picked[g.id] = g.def || 0; });
+    renderSheet();
+    sheet.hidden = false;
+    document.body.classList.add('is-locked', 'is-sheet-open');
+    panel.scrollTop = 0;
+    /* analytics hook: track('product_view', {product_id: p.id, brand: p.brand}); */
+    if(!sheetPushed){ history.pushState({sheet:1}, ''); sheetPushed = true; }
+  }
+
+  function closeSheet(fromPop){
+    if(sheet.hidden) return;
+    sheet.hidden = true;
+    current = null;
+    document.body.classList.remove('is-locked', 'is-sheet-open');
+    panel.style.transform = '';
+    if(sheetPushed && !fromPop){ sheetPushed = false; history.back(); }
+    else sheetPushed = false;
+  }
+
+  document.addEventListener('click', function(e){
+    var open = e.target.closest('[data-open]');
+    if(open){ openSheet(open.getAttribute('data-open')); return; }
+
+    if(e.target.closest('[data-sheet-close]')){ closeSheet(); return; }
+    if(e.target === sheet){ closeSheet(); return; }          /* tap outside */
+
+    var pill = e.target.closest('[data-vg]');
+    if(pill && current){
+      picked[pill.getAttribute('data-vg')] = +pill.getAttribute('data-vi');
+      /* analytics hook: track('variant_select', {product_id: current.id}); */
+      var keep = panel.scrollTop;      /* re-render resets it; don't yank the user to the top */
+      renderSheet();
+      panel.scrollTop = keep;
+    }
+  });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && !sheet.hidden) closeSheet();
+  });
+
+  /* Android hardware / gesture back closes the sheet instead of leaving the page */
+  window.addEventListener('popstate', function(){
+    if(!sheet.hidden) closeSheet(true);
+  });
+
+  /* Re-render on language switch so the pre-filled WhatsApp text follows suit */
+  document.addEventListener('click', function(e){
+    if(e.target.closest('[data-set-lang]') && current) renderSheet();
+  });
+
+  /* Swipe the grab handle down to dismiss */
+  (function(){
+    var y0 = null;
+    document.getElementById('sheetGrab').addEventListener('touchstart', function(e){
+      y0 = e.touches[0].clientY;
+      sheet.classList.add('is-dragging');
+    }, {passive:true});
+    document.addEventListener('touchmove', function(e){
+      if(y0 === null) return;
+      var dy = Math.max(0, e.touches[0].clientY - y0);
+      panel.style.transform = 'translateY(' + dy + 'px)';
+    }, {passive:true});
+    document.addEventListener('touchend', function(e){
+      if(y0 === null) return;
+      var dy = (e.changedTouches[0].clientY - y0);
+      sheet.classList.remove('is-dragging');
+      y0 = null;
+      if(dy > 80) closeSheet(); else panel.style.transform = '';
+    });
+  })();
+
+  /* ===============================================================
+     TRUST STRIP — the five differentiators, exactly as briefed
+     =============================================================== */
+  var TRUST = [
+    {icon:S+'<path d="M12 2l8 3v6c0 5-3.4 9-8 11-4.6-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg>',
+     h:{mr:'अधिकृत डीलर',en:'Authorised dealer'},
+     p:{mr:'१२+ ब्रँडचे सर्टिफिकेट',en:'Certificates for 12+ brands'}},
+    {icon:S+'<path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>',
+     h:{mr:'असली, सीलबंद माल',en:'Genuine sealed stock'},
+     p:{mr:'ISI मार्क पाईप, ब्रँड कार्टन, वॉरंटी',en:'ISI-marked pipes, brand cartons, warranty'}},
+    {icon:S+'<path d="M3 10l9-6 9 6v10H3z"/><path d="M7 20v-6h10v6M7 17h10"/></svg>',
+     h:{mr:'आज स्टॉकमध्ये',en:'In stock today'},
+     p:{mr:'१,८००+ उत्पादने — तुम्हाला हवं ते आज मिळेल',en:'1,800+ products on our shelf today'}},
+    {icon:S+'<path d="M15 4a5 5 0 00-4.6 7L4 17.4 6.6 20l6.4-6.4A5 5 0 0020 9l-3 1-2-2z"/></svg>',
+     h:{mr:'पंप दुरुस्ती आमच्याकडेच',en:'We service what we sell'},
+     p:{mr:'KSB आणि Synchron पंपांची दुरुस्ती',en:'In-house KSB & Synchron pump service'}},
+    {icon:S+'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>',
+     h:{mr:'मराठीत सल्ला',en:'Advice in Marathi'},
+     p:{mr:'पंप निवड, ठिबक लेआउट, फिल्टर सल्ला',en:'Pump selection, drip layout, filter guidance'}}
+  ];
+  document.getElementById('trustStrip').innerHTML = TRUST.map(function(t){
+    return '<article class="tcard">' + t.icon +
+             '<h3>' + both(t.h) + '</h3>' +
+             '<p>' + both(t.p) + '</p>' +
+           '</article>';
+  }).join('');
+
+  /* ===============================================================
+     PROOF GALLERY — placeholders only. No stock photography, and no
+     real photo goes live without documented consent from anyone in it.
+     =============================================================== */
+  var GALLERY = [
+    {icon:'drop', mr:'ठिबक सिंचन इंस्टॉलेशन — मोहोळ',      en:'Drip irrigation installation — Mohol'},
+    {icon:'pump', mr:'सबमर्सिबल पंप बसवणी — मंगळवेढा',     en:'Submersible pump fitting — Mangalwedha'},
+    {icon:'bag',  mr:'सिमेंट डिलिव्हरी — कामती परिसर',      en:'Cement delivery — Kamati area'},
+    {icon:'pipe', mr:'मुख्य पाईपलाईन — सांगोला',           en:'Main pipeline — Sangola'},
+    {icon:'tank', mr:'पाण्याची टाकी बसवणी — कुरूळ',        en:'Water tank fitting — Kurul'},
+    {icon:'bar',  mr:'स्टील पुरवठा — सोलापूर तालुका',       en:'Steel supply — Solapur taluka'}
+  ];
+  document.getElementById('gallery').innerHTML = GALLERY.map(function(g){
+    return '<figure class="gcard">' +
+             '<div class="gcard__ph">' + icon(g.icon) +
+               '<span><span class="mr">फोटो लवकरच</span><span class="en">Photo coming soon</span></span>' +
+             '</div>' +
+             '<figcaption class="gcard__cap">' + both(g) + '</figcaption>' +
+           '</figure>';
+  }).join('');
+
+  /* ===============================================================
+     PRICE-LIST CAPTURE
+     =============================================================== */
+  var pForm    = document.getElementById('priceForm');
+  var pName    = document.getElementById('plName');
+  var pPhone   = document.getElementById('plPhone');
+  var pConsent = document.getElementById('plConsent');
+
+  /* Someone who gave their number during onboarding shouldn't type it twice.
+     Runs at load for return visitors, and again right after onboarding. */
+  function prefillPriceList(){
+    var raw = store('ttc_lead');
+    if(!raw) return;
+    try{
+      var lead = JSON.parse(raw);
+      if(lead && lead.phone){ pPhone.value = lead.phone; pConsent.checked = true; }
+      if(lead && lead.name && !pName.value) pName.value = lead.name;
+    }catch(e){}
+  }
+  prefillPriceList();
+
+  pPhone.addEventListener('input', function(){
+    normalisePhone(pPhone);
+    document.getElementById('plPhoneField').classList.remove('has-error');
+  });
+  pName.addEventListener('input', function(){
+    document.getElementById('plNameField').classList.remove('has-error');
+  });
+  pConsent.addEventListener('change', function(){
+    document.getElementById('plConsentField').classList.remove('has-error');
+  });
+
+  pForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var okName = pName.value.trim().length > 1;
+    var okPhone = /^[6-9]\d{9}$/.test(pPhone.value);
+    var okConsent = pConsent.checked;
+    document.getElementById('plNameField').classList.toggle('has-error', !okName);
+    document.getElementById('plPhoneField').classList.toggle('has-error', !okPhone);
+    document.getElementById('plConsentField').classList.toggle('has-error', !okConsent);
+    if(!okName || !okPhone || !okConsent){
+      (!okName ? pName : !okPhone ? pPhone : pConsent).focus();
+      return;
+    }
+
+    var name = pName.value.trim();
+    var lead = {
+      name: name, phone: pPhone.value,
+      language: root.getAttribute('data-lang'),
+      whatsapp_consent: true,
+      consent_timestamp: new Date().toISOString(),
+      source: 'website_pricelist'
+    };
+    store('ttc_lead', JSON.stringify(lead));
+    /* BACKEND: POST `lead` to the Google Sheets / Formspree endpoint here. */
+    /* analytics hook: track('pricelist_submit'); */
+
+    var msg = root.getAttribute('data-lang') === 'mr'
+      ? 'नमस्कार, मी ' + name + '. मला आजची दरसूची हवी आहे.'
+      : "Hello, I'm " + name + ". I'd like today's price list.";
+    window.open(waLink(msg, 'pricelist'), '_blank', 'noopener');
+
+    pForm.hidden = true;
+    document.getElementById('priceDone').hidden = false;
+  });
+
+  /* ===============================================================
+     STICKY BUTTON — the intro chip bows out after three seconds
+     =============================================================== */
+  setTimeout(function(){
+    var chip = document.getElementById('fabChip');
+    if(chip) chip.classList.add('is-gone');
+  }, 3000);
+
+  /* ===============================================================
+     HERO FILM
+     A looping autoplay film is exactly the motion prefers-reduced-motion
+     is for. Pausing before it starts leaves the poster on screen, so the
+     hero still looks complete — no element is hidden.
+     =============================================================== */
+  (function(){
+    var film = document.getElementById('heroFilm');
+    if(!film) return;
+
+    if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      film.autoplay = false;
+      film.removeAttribute('autoplay');
+      film.pause();
+      return;                       /* poster stays; nothing downloads */
+    }
+
+    /* The src is held back until the page has finished loading. Attached up
+       front, an autoplaying 790 KB file competes with the stylesheet and the
+       Devanagari font on a slow rural connection and pushes first paint past
+       7 seconds. The poster is on screen the whole time, so the hero looks
+       finished from the first frame and the film arrives as an enhancement. */
+    function start(){
+      if(film.src) return;
+      film.src = film.getAttribute('data-src');
+      var p = film.play();
+      if(p && p.catch) p.catch(function(){});   /* a blocked autoplay keeps the poster */
+    }
+    if(document.readyState === 'complete') start();
+    else window.addEventListener('load', start);
+  })();
+
+  /* ===============================================================
+     SCROLL REVEAL
+     Applied from JS so a scripting failure leaves content visible, and
+     skipped entirely when the visitor asks for reduced motion.
+     =============================================================== */
+  (function(){
+    var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(calm || !('IntersectionObserver' in window)) return;
+
+    var targets = document.querySelectorAll(
+      '.hero__copy, .brands__group, .doors, .delivery, .tcard, .gcard, .find__grid, .pricelist__inner, .section__head'
+    );
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        en.target.classList.add('is-in');
+        io.unobserve(en.target);          /* fire once; no work on later scrolls */
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.05});
+
+    Array.prototype.forEach.call(targets, function(el){
+      el.classList.add('reveal');
+      io.observe(el);
+    });
+  })();
+
+  /* Exposed for later phases (product cards, price-list form) */
+  window.TTC = {
+    setLang: setLang,
+    getLang: function(){ return root.getAttribute('data-lang'); },
+    waLink: waLink,
+    store: store
+  };
+})();
+</script>
+</body>
+</html>
